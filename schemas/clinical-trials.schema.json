@@ -1,0 +1,67 @@
+{
+ "$schema": "https://specs.frictionlessdata.io/schemas/table-schema.json",
+ "title": "clinical-trials.csv",
+ "description": "199 studies registered on ClinicalTrials.gov for 6 names, each with its phase, status, sponsor and dates.",
+ "fields": [
+  {
+   "name": "snapshot_date",
+   "type": "string"
+  },
+  {
+   "name": "compound",
+   "type": "string"
+  },
+  {
+   "name": "nct_id",
+   "type": "string"
+  },
+  {
+   "name": "clinicaltrials_gov_url",
+   "type": "string"
+  },
+  {
+   "name": "title",
+   "type": "string"
+  },
+  {
+   "name": "phases",
+   "type": "string"
+  },
+  {
+   "name": "status_on_snapshot_date",
+   "type": "string"
+  },
+  {
+   "name": "role_of_compound",
+   "type": "string"
+  },
+  {
+   "name": "in_a_combination",
+   "type": "string"
+  },
+  {
+   "name": "sponsor_posted_results",
+   "type": "string"
+  },
+  {
+   "name": "lead_sponsor",
+   "type": "string"
+  },
+  {
+   "name": "last_update",
+   "type": "string"
+  },
+  {
+   "name": "start",
+   "type": "string"
+  },
+  {
+   "name": "primary_completion",
+   "type": "string"
+  },
+  {
+   "name": "enrollment",
+   "type": "string"
+  }
+ ]
+}

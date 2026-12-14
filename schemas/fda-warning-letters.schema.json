@@ -1,0 +1,43 @@
+{
+ "$schema": "https://specs.frictionlessdata.io/schemas/table-schema.json",
+ "title": "fda-warning-letters.csv",
+ "description": "193 letters from FDA's warning letter list, each with its recipient as FDA lists it, issue date, category and link on fda.gov.",
+ "fields": [
+  {
+   "name": "snapshot_date",
+   "type": "string"
+  },
+  {
+   "name": "issued",
+   "type": "string"
+  },
+  {
+   "name": "posted",
+   "type": "string"
+  },
+  {
+   "name": "recipient",
+   "type": "string"
+  },
+  {
+   "name": "fda_office",
+   "type": "string"
+  },
+  {
+   "name": "fda_subject",
+   "type": "string"
+  },
+  {
+   "name": "kind",
+   "type": "string"
+  },
+  {
+   "name": "search_terms_matched",
+   "type": "string"
+  },
+  {
+   "name": "fda_letter_url",
+   "type": "string"
+  }
+ ]
+}

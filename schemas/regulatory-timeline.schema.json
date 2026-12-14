@@ -1,0 +1,35 @@
+{
+ "$schema": "https://specs.frictionlessdata.io/schemas/table-schema.json",
+ "title": "regulatory-timeline.csv",
+ "description": "Dated changes from FDA, HHS and DEA for the compounds Drawline covers, each with the agency page it comes from.",
+ "fields": [
+  {
+   "name": "frozen",
+   "type": "string"
+  },
+  {
+   "name": "date",
+   "type": "string"
+  },
+  {
+   "name": "date_as_shown",
+   "type": "string"
+  },
+  {
+   "name": "what_happened",
+   "type": "string"
+  },
+  {
+   "name": "compounds",
+   "type": "string"
+  },
+  {
+   "name": "source",
+   "type": "string"
+  },
+  {
+   "name": "source_url",
+   "type": "string"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "The State of Peptides and GLP-1s 2026: data"
+authors:
+  - name: "Drawline Research"
+url: "https://usedrawline.com/data/state-of-peptides-glp-1s-2026/"
+repository-code: "https://github.com/drawlinehq/peptide-glp1-data"
+license: CC-BY-4.0
+version: "2026.2"
+date-released: "2026-12-14"

@@ -1,0 +1,3764 @@
+{
+ "edition": 2026,
+ "data_year": 2026,
+ "ahead": false,
+ "frozen": "2026-12-13",
+ "title": "The State of Peptides and GLP-1s 2026",
+ "publisher": "Drawline Research",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "snapshots": {
+  "faers": "faers-2026-12-13",
+  "warning-letters": "warning-letters-2026-12-13",
+  "trials": "trials-2026-12-13"
+ },
+ "pulled": {
+  "faers": "2026-12-13",
+  "warning-letters": "2026-12-13",
+  "trials": "2026-12-13"
+ },
+ "faers_window": [
+  "2004-02-13",
+  "2026-09-30"
+ ],
+ "faers_drug_names": [
+  "Semaglutide",
+  "Tirzepatide",
+  "Liraglutide",
+  "Dulaglutide"
+ ],
+ "faers_dose_terms": [
+  "Accidental overdose",
+  "Overdose",
+  "Incorrect dose administered",
+  "Extra dose administered",
+  "Incorrect dose administered by device",
+  "Accidental underdose",
+  "Underdose"
+ ],
+ "letter_terms": [
+  "semaglutide",
+  "tirzepatide",
+  "retatrutide",
+  "liraglutide",
+  "cagrilintide",
+  "BPC-157",
+  "TB-500",
+  "ipamorelin",
+  "sermorelin",
+  "tesamorelin",
+  "\"research peptide\"",
+  "\"research use only\" peptide"
+ ],
+ "figures": {
+  "letters_total": 193,
+  "letters_first": "2021-11-10",
+  "letters_last": "2026-11-24",
+  "letters_year": 106,
+  "letters_prev": 72,
+  "letters_earlier": 15,
+  "letters_before": 87,
+  "letters_telehealth": 139,
+  "letters_peptide": 14,
+  "letters_glp1": 189,
+  "letters_terms": 12,
+  "letters_year_last": "2026-11-24",
+  "trials_total": 199,
+  "trials_names": 6,
+  "trials_p3": 87,
+  "trials_top3": 189,
+  "trials_p3_top3": 87,
+  "trials_started_year": 50,
+  "trials_results": 38,
+  "trials_p3_due": 13,
+  "bpc_studies": 4,
+  "bpc_results": 0,
+  "faers_total": 429829,
+  "faers_serious": 134597,
+  "faers_dose": 68499,
+  "faers_dose_terms": 7,
+  "faers_drugs": 4,
+  "index_claims": 210,
+  "index_compounds": 89,
+  "index_weak": 138,
+  "index_none": 34,
+  "index_strong": 49,
+  "index_not_approved": 144,
+  "timeline_year": 8,
+  "voted": 7,
+  "profiles": 90,
+  "places": 6,
+  "places_no_peptide_name": 3,
+  "places_no_compounded": 5,
+  "goals": 8,
+  "goal_top2_claims": 46,
+  "goal_top2_weak": 45,
+  "goal_named_claims": 127,
+  "letters_top4": 143,
+  "letters_prev_matched": 70,
+  "trials_started_prev": 32,
+  "trials_p3_next": 17,
+  "letters_dates": 41,
+  "goal_small": 2,
+  "trials_p3_next_withdrawn": 1,
+  "bpc_named": 3,
+  "trials_completed": 115,
+  "trials_completed_results": 37,
+  "trials_p3_ongoing": 54,
+  "trials_p3_completed": 31,
+  "trials_p3_top2": 75,
+  "faers_dose_top": 49939
+ },
+ "letters_by_year": {
+  "2021": 1,
+  "2022": 1,
+  "2023": 3,
+  "2024": 10,
+  "2025": 72,
+  "2026": 106
+ },
+ "letters_by_month": {
+  "2025-01": 1,
+  "2025-02": 1,
+  "2025-03": 1,
+  "2025-04": 2,
+  "2025-05": 1,
+  "2025-06": 1,
+  "2025-07": 1,
+  "2025-09": 61,
+  "2025-10": 1,
+  "2025-12": 2,
+  "2026-01": 2,
+  "2026-02": 31,
+  "2026-03": 6,
+  "2026-04": 2,
+  "2026-05": 1,
+  "2026-06": 26,
+  "2026-08": 5,
+  "2026-09": 3,
+  "2026-10": 1,
+  "2026-11": 29
+ },
+ "letters_by_category": {
+  "telehealth": 139,
+  "online": 32,
+  "compounding": 10,
+  "manufacturing": 6,
+  "advertising": 4,
+  "other": 2
+ },
+ "sponsors_top3": [
+  [
+   "Eli Lilly and Company",
+   83
+  ],
+  [
+   "Novo Nordisk A/S",
+   70
+  ],
+  [
+   "Boehringer Ingelheim",
+   36
+  ]
+ ],
+ "trials_by_compound": [
+  {
+   "slug": "retatrutide",
+   "name": "Retatrutide",
+   "studies": 34,
+   "phase3": 14,
+   "open": 11,
+   "completed": 22,
+   "results": 4
+  },
+  {
+   "slug": "orforglipron",
+   "name": "Orforglipron",
+   "studies": 54,
+   "phase3": 27,
+   "open": 21,
+   "completed": 33,
+   "results": 30
+  },
+  {
+   "slug": "survodutide",
+   "name": "Survodutide",
+   "studies": 37,
+   "phase3": 12,
+   "open": 11,
+   "completed": 26,
+   "results": 3
+  },
+  {
+   "slug": "cagrisema",
+   "name": "Cagrilintide and CagriSema",
+   "studies": 46,
+   "phase3": 23,
+   "open": 20,
+   "completed": 24,
+   "results": 1
+  },
+  {
+   "slug": "amycretin",
+   "name": "Amycretin",
+   "studies": 24,
+   "phase3": 11,
+   "open": 15,
+   "completed": 9,
+   "results": 0
+  },
+  {
+   "slug": "bpc-157",
+   "name": "BPC-157",
+   "studies": 4,
+   "phase3": 0,
+   "open": 2,
+   "completed": 1,
+   "results": 0
+  }
+ ],
+ "faers_by_year": {
+  "2021": 20581,
+  "2022": 26048,
+  "2023": 43677,
+  "2024": 60225,
+  "2025": 95829,
+  "2026": 95959
+ },
+ "index_by_level": {
+  "strong": 49,
+  "moderate": 23,
+  "limited": 69,
+  "preclinical": 35,
+  "none": 34
+ },
+ "level_labels": {
+  "strong": "Strong evidence",
+  "moderate": "Moderate evidence",
+  "limited": "Limited evidence",
+  "preclinical": "Preclinical only",
+  "none": "No good evidence"
+ },
+ "level_defs": {
+  "strong": "At least two randomized controlled trials, each with 100 or more people and lasting 12 weeks or more, agree on the claimed outcome; or one such trial with 1,000 or more people; or a meta-analysis of such trials. It also covers replacing a missing hormone or nutrient, where the effect is large, measured directly and confirmed over decades of use.",
+  "moderate": "At least one randomized controlled trial of 100 or more people over 12 weeks or more shows the outcome; or larger trials that measured a stand-in (a lab value, a scan or a biopsy) rather than the outcome itself.",
+  "limited": "Human studies that are small (under 100 people), short (under 12 weeks), uncontrolled or single-group, case reports, or trials with a serious problem such as an expression of concern.",
+  "preclinical": "Animal or lab-dish studies only. It has not been shown in people.",
+  "none": "No study tests the claim in people, or trials tested it and found no effect."
+ },
+ "voted_names": [
+  "BPC-157",
+  "KPV",
+  "TB-500",
+  "MOTS-c",
+  "Semax",
+  "Epitalon",
+  "DSIP"
+ ],
+ "index": [
+  {
+   "slug": "1-testosterone-dhb",
+   "compound": "1-Testosterone",
+   "goal": "Muscle and strength",
+   "claim": "Muscle growth with little water retention",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "17beta-hydroxy-5alpha-androst-1-en-3-one (1-testosterone) is a potent androgen with anabolic properties (Toxicol Lett 2006)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/16621347/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "5-amino-1mq",
+   "compound": "5-Amino-1MQ",
+   "goal": "Weight and fat loss",
+   "claim": "Fat loss",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Neelakantan H et al. Selective and membrane-permeable small molecule inhibitors of nicotinamide N-methyltransferase reverse high fat diet-induced obesity in mice. Biochem Pharmacol 2018",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29155147/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "5-amino-1mq",
+   "compound": "5-Amino-1MQ",
+   "goal": "Muscle and strength",
+   "claim": "Muscle repair in aging",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Neelakantan H et al. Small molecule nicotinamide N-methyltransferase inhibitor activates senescent muscle stem cells and improves regenerative capacity of aged skeletal muscle. Biochem Pharmacol 2019",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/30753815/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "abaloparatide-tymlos",
+   "compound": "Abaloparatide",
+   "goal": "Other claims",
+   "claim": "Fewer bone fractures in osteoporosis",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Tymlos",
+   "source": "Miller et al., abaloparatide vs placebo on new vertebral fractures, JAMA (2016)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/27533157/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "adipotide-ftpp",
+   "compound": "Adipotide",
+   "goal": "Weight and fat loss",
+   "claim": "Fat loss",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Barnhart et al., adipotide in obese monkeys, Sci Transl Med (2011)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/22072637/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "afamelanotide-scenesse",
+   "compound": "Afamelanotide",
+   "goal": "Other claims",
+   "claim": "Pain-free sun exposure in erythropoietic protoporphyria",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Scenesse",
+   "source": "DailyMed: Scenesse (afamelanotide) implant label",
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=94f53286-11dd-7fbb-e053-2a95a90a7c48",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "afamelanotide-scenesse",
+   "compound": "Afamelanotide",
+   "goal": "Skin and hair",
+   "claim": "Cosmetic tanning",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Habbema et al., risks of unregulated alpha-MSH analogues, Int J Dermatol (2017)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/28266027/",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "amycretin",
+   "compound": "Amycretin",
+   "goal": "Weight and fat loss",
+   "claim": "Weight loss",
+   "level": "moderate",
+   "level_label": "Moderate evidence",
+   "approved": "Not approved anywhere",
+   "source": "Dahl et al., amycretin injection phase 1b/2a trial in overweight or obesity, Lancet (2025)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/40550231/",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "amycretin",
+   "compound": "Amycretin",
+   "goal": "Other claims",
+   "claim": "Blood sugar control",
+   "level": "moderate",
+   "level_label": "Moderate evidence",
+   "approved": "Not approved anywhere",
+   "source": "Mora et al., weekly zenagamtide (amycretin) injection in type 2 diabetes, phase 2, Lancet (2026)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/42532080/",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "anastrozole-arimidex",
+   "compound": "Anastrozole",
+   "goal": "Other claims",
+   "claim": "Breast cancer treatment",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Arimidex",
+   "source": "Arimidex (anastrozole) prescribing information, FDA",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2014/020541s029lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "anastrozole-arimidex",
+   "compound": "Anastrozole",
+   "goal": "Muscle and strength",
+   "claim": "Higher testosterone in men",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Burnett-Bowie SA et al. Effects of aromatase inhibition on bone mineral density and bone turnover in older men with low testosterone levels. J Clin Endocrinol Metab 2009",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2795655",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "anastrozole-arimidex",
+   "compound": "Anastrozole",
+   "goal": "Other claims",
+   "claim": "Treating gynecomastia",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Arimidex (anastrozole) prescribing information, FDA",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2014/020541s029lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "aod-9604",
+   "compound": "AOD-9604",
+   "goal": "Weight and fat loss",
+   "claim": "Fat loss",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Heffernan et al., AOD9604 and fat metabolism in obese mice (2001)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/11713213/",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "boldenone-equipoise",
+   "compound": "Boldenone",
+   "goal": "Muscle and strength",
+   "claim": "Steady muscle gain",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Evaluation of boldenone undecylenate as an anabolic agent in horses (Can Vet J 1973)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1696168/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "boldenone-equipoise",
+   "compound": "Boldenone",
+   "goal": "Other claims",
+   "claim": "Better appetite",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Evaluation of boldenone undecylenate as an anabolic agent in horses (Can Vet J 1973)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1696168/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "bpc-157",
+   "compound": "BPC-157",
+   "goal": "Recovery and healing",
+   "claim": "Tendon and ligament healing",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Staresinic et al., BPC 157 accelerates healing of transected rat Achilles tendon (2003)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/14554208/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "bpc-157",
+   "compound": "BPC-157",
+   "goal": "Recovery and healing",
+   "claim": "Joint pain relief",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Lee and Padgett, intra-articular BPC 157 for knee pain (2021)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/34324435/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "bpc-157",
+   "compound": "BPC-157",
+   "goal": "Other claims",
+   "claim": "Gut healing (ulcers, bowel inflammation)",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Sikiric et al., BPC 157 in the gastrointestinal tract, review (2011)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/21548867/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "bremelanotide-pt-141",
+   "compound": "Bremelanotide",
+   "goal": "Libido and sexual function",
+   "claim": "Low sexual desire in women",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Vyleesi",
+   "source": "FDA: Vyleesi drug trials snapshot",
+   "source_url": "https://www.fda.gov/drugs/drug-safety-and-availability/drug-trials-snapshots-vyleesi",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "bremelanotide-pt-141",
+   "compound": "Bremelanotide",
+   "goal": "Libido and sexual function",
+   "claim": "Erections in men",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Diamond et al., PT-141 with sildenafil in erectile dysfunction (2005)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/15833522/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "cabergoline-dostinex",
+   "compound": "Cabergoline",
+   "goal": "Other claims",
+   "claim": "Lowering high prolactin",
+   "level": "moderate",
+   "level_label": "Moderate evidence",
+   "approved": "FDA: Dostinex",
+   "source": "Dostinex (cabergoline) prescribing information, FDA",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2011/020664s011lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "cabergoline-dostinex",
+   "compound": "Cabergoline",
+   "goal": "Libido and sexual function",
+   "claim": "Sexual function and shorter refractory period",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Kruger TH et al. Effects of acute prolactin manipulation on sexual drive and function in males. J Endocrinol 2003",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/14656205/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "cagrilintide-cagrisema",
+   "compound": "Cagrilintide",
+   "goal": "Weight and fat loss",
+   "claim": "Weight loss",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "Under FDA review",
+   "source": "Garvey et al., REDEFINE 1, NEJM (2025)",
+   "source_url": "https://doi.org/10.1056/NEJMoa2502081",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "cagrilintide-cagrisema",
+   "compound": "Cagrilintide",
+   "goal": "Other claims",
+   "claim": "Blood sugar control",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "Under FDA review",
+   "source": "Davies et al., REDEFINE 2, NEJM (2025)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/40544432/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "chlorodehydromethyltestosterone-turinabol",
+   "compound": "Chlorodehydromethyltestosterone",
+   "goal": "Muscle and strength",
+   "claim": "Muscle and performance gains",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Hormonal doping and androgenization of athletes: a secret program of the German Democratic Republic government (Clin Chem 1997)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/9216474/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "chlorodehydromethyltestosterone-turinabol",
+   "compound": "Chlorodehydromethyltestosterone",
+   "goal": "Weight and fat loss",
+   "claim": "Lean gains without water retention",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Hormonal doping and androgenization of athletes: a secret program of the German Democratic Republic government (Clin Chem 1997)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/9216474/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "chorionic-gonadotropin-hcg",
+   "compound": "Human chorionic gonadotropin",
+   "goal": "Other claims",
+   "claim": "Fertility and low testosterone from pituitary causes",
+   "level": "moderate",
+   "level_label": "Moderate evidence",
+   "approved": "FDA: Novarel, Pregnyl",
+   "source": "Pregnyl (chorionic gonadotropin) prescribing information, FDA",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2011/017692s021lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "chorionic-gonadotropin-hcg",
+   "compound": "Human chorionic gonadotropin",
+   "goal": "Weight and fat loss",
+   "claim": "Weight loss (HCG diet)",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Lijesen GK et al. The effect of human chorionic gonadotropin (HCG) in the treatment of obesity by means of the Simeons therapy: a criteria-based meta-analysis. Br J Clin Pharmacol 1995",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/8527285/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "chorionic-gonadotropin-hcg",
+   "compound": "Human chorionic gonadotropin",
+   "goal": "Other claims",
+   "claim": "Keeping testicular function during testosterone use",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Coviello AD et al. Low-dose human chorionic gonadotropin maintains intratesticular testosterone in normal men with testosterone-induced gonadotropin suppression. J Clin Endocrinol Metab 2005",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/15713727/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "cjc-1295-ipamorelin",
+   "compound": "CJC-1295 and ipamorelin",
+   "goal": "Muscle and strength",
+   "claim": "Muscle gain and fat loss",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Teichman et al., CJC-1295 in healthy adults, J Clin Endocrinol Metab (2006)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/16352683/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "cjc-1295-ipamorelin",
+   "compound": "CJC-1295 and ipamorelin",
+   "goal": "Other claims",
+   "claim": "Raises growth hormone",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Teichman et al., CJC-1295 in healthy adults, J Clin Endocrinol Metab (2006)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/16352683/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "cjc-1295-ipamorelin",
+   "compound": "CJC-1295 and ipamorelin",
+   "goal": "Longevity and energy",
+   "claim": "Anti-aging",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Beck et al., ipamorelin for postoperative ileus, randomized trial (2014)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/25331030/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "clenbuterol-clen",
+   "compound": "Clenbuterol",
+   "goal": "Weight and fat loss",
+   "claim": "Fat loss",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "A descriptive study of adverse events from clenbuterol misuse and abuse for weight loss and bodybuilding (poison center case review), PubMed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/23844963/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "clenbuterol-clen",
+   "compound": "Clenbuterol",
+   "goal": "Muscle and strength",
+   "claim": "Muscle growth",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Clenbuterol increases lean muscle mass but not endurance in patients with chronic heart failure. J Heart Lung Transplant 2008",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/18374884/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "clomiphene-clomid",
+   "compound": "Clomiphene citrate",
+   "goal": "Other claims",
+   "claim": "Ovulation for fertility",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Clomid",
+   "source": "DailyMed: Clomid (clomiphene citrate) label",
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ca373c1-4dba-4126-8616-5c533d606fe5",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "clomiphene-clomid",
+   "compound": "Clomiphene citrate",
+   "goal": "Muscle and strength",
+   "claim": "Higher testosterone in men",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Clomiphene or enclomiphene citrate for the treatment of male hypogonadism: a systematic review and meta-analysis of randomized controlled trials. Arch Endocrinol Metab 2025",
+   "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12510335/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "clomiphene-clomid",
+   "compound": "Clomiphene citrate",
+   "goal": "Other claims",
+   "claim": "Male fertility",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Chua ME et al. Revisiting oestrogen antagonists (clomiphene or tamoxifen) as medical empiric therapy for idiopathic male infertility: a meta-analysis. Andrology 2013",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/23970453/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "drostanolone-masteron",
+   "compound": "Drostanolone",
+   "goal": "Other claims",
+   "claim": "Treating advanced breast cancer",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "Formerly marketed; not marketed in the US",
+   "source": "Androgen therapy of incurable breast neoplasms. Controlled clinical study: nandrolone, testololactone, drostanolone (Onkologie 1978)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/362297/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "drostanolone-masteron",
+   "compound": "Drostanolone",
+   "goal": "Muscle and strength",
+   "claim": "Hard, dry muscle look",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Metabolic effects of anabolic steroids (Wien Med Wochenschr 1993)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/8256449/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "dsip",
+   "compound": "DSIP",
+   "goal": "Sleep",
+   "claim": "Deeper sleep",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Bes et al., DSIP in chronic insomnia (1992)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/1299794/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "dsip",
+   "compound": "DSIP",
+   "goal": "Other claims",
+   "claim": "Easing drug and alcohol withdrawal",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Dick et al., DSIP in withdrawal (1984)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/6548969/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "dulaglutide",
+   "compound": "Dulaglutide",
+   "goal": "Other claims",
+   "claim": "Blood sugar control and heart risk",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Trulicity",
+   "source": "FDA label: Trulicity (dulaglutide), 2026",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/125469s065lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "dulaglutide",
+   "compound": "Dulaglutide",
+   "goal": "Weight and fat loss",
+   "claim": "Weight loss",
+   "level": "moderate",
+   "level_label": "Moderate evidence",
+   "approved": "",
+   "source": "FDA label: Trulicity (dulaglutide), 2026",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/125469s065lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "elamipretide-forzinity",
+   "compound": "Elamipretide",
+   "goal": "Other claims",
+   "claim": "Barth syndrome",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "FDA: Forzinity, accelerated approval",
+   "source": "FDA: accelerated approval of first treatment for Barth syndrome",
+   "source_url": "https://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-first-treatment-barth-syndrome",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "elamipretide-forzinity",
+   "compound": "Elamipretide",
+   "goal": "Other claims",
+   "claim": "Mitochondrial myopathy",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Karaa et al., MMPOWER-3 trial, Neurology (2023)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37268435/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "elamipretide-forzinity",
+   "compound": "Elamipretide",
+   "goal": "Longevity and energy",
+   "claim": "Anti-aging and energy",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "FDA Drug Trials Snapshots: Forzinity",
+   "source_url": "https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-forzinity",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "epitalon",
+   "compound": "Epitalon",
+   "goal": "Longevity and energy",
+   "claim": "Longer telomeres, anti-aging",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Khavinson et al., epithalon induces telomerase activity in human somatic cells (2003)",
+   "source_url": "https://www.doi.org/10.1023/A:1025493705728",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "epitalon",
+   "compound": "Epitalon",
+   "goal": "Sleep",
+   "claim": "Better sleep",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "FDA: epitalon briefing document, July 2026",
+   "source_url": "https://www.fda.gov/media/193345/download",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "exemestane-aromasin",
+   "compound": "Exemestane",
+   "goal": "Other claims",
+   "claim": "Breast cancer treatment",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Aromasin",
+   "source": "Aromasin (exemestane) prescribing information, FDA",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/020753s022lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "exemestane-aromasin",
+   "compound": "Exemestane",
+   "goal": "Muscle and strength",
+   "claim": "Higher testosterone in men",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Mauras N et al. Pharmacokinetics and dose finding of a potent aromatase inhibitor, Aromasin (exemestane), in young males. J Clin Endocrinol Metab 2003",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/14671195/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "exenatide-byetta-bydureon",
+   "compound": "Exenatide",
+   "goal": "Other claims",
+   "claim": "Blood sugar control in type 2 diabetes",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Byetta and Bydureon BCise (approvals since withdrawn); generic exenatide",
+   "source": "FDA label: Bydureon BCise (exenatide extended-release), 2025",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/209210s025lbl.pdf",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "exenatide-byetta-bydureon",
+   "compound": "Exenatide",
+   "goal": "Weight and fat loss",
+   "claim": "Weight loss",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "FDA label: Bydureon BCise (exenatide extended-release), 2025",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/209210s025lbl.pdf",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "exenatide-byetta-bydureon",
+   "compound": "Exenatide",
+   "goal": "Other claims",
+   "claim": "Lower pressure in the head (intracranial hypertension)",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Mitchell et al., exenatide in idiopathic intracranial hypertension, Brain (2023)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/36907221/",
+   "checked": "2026-12-12"
+  },
+  {
+   "slug": "finasteride-propecia",
+   "compound": "Finasteride",
+   "goal": "Skin and hair",
+   "claim": "Hair regrowth in men",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Propecia",
+   "source": "Propecia (finasteride) prescribing information, FDA",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2011/020788s022lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "finasteride-propecia",
+   "compound": "Finasteride",
+   "goal": "Other claims",
+   "claim": "Enlarged prostate symptoms",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Proscar",
+   "source": "Proscar (finasteride) prescribing information, FDA",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020180s050lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "finasteride-propecia",
+   "compound": "Finasteride",
+   "goal": "Skin and hair",
+   "claim": "Hair regrowth in women",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Price VH et al. Lack of efficacy of finasteride in postmenopausal women with androgenetic alopecia. J Am Acad Dermatol 2000",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/10754433/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "fluoxymesterone-halotestin",
+   "compound": "Fluoxymesterone",
+   "goal": "Other claims",
+   "claim": "Hormone replacement and breast cancer treatment",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "FDA: Androxy",
+   "source": "Fluoxymesterone: MedlinePlus Drug Information",
+   "source_url": "https://medlineplus.gov/druginfo/meds/a682690.html",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "fluoxymesterone-halotestin",
+   "compound": "Fluoxymesterone",
+   "goal": "Muscle and strength",
+   "claim": "Strength without weight gain",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Metabolic effects of anabolic steroids (Wien Med Wochenschr 1993)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/8256449/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "ghk-cu",
+   "compound": "GHK-Cu",
+   "goal": "Skin and hair",
+   "claim": "Fewer wrinkles, firmer skin (topical)",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Effects of topical copper tripeptide complex on CO2 laser-resurfaced skin (2006)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/16847171/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "ghk-cu",
+   "compound": "GHK-Cu",
+   "goal": "Recovery and healing",
+   "claim": "Wound healing and tissue repair (injected)",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Pickart and Margolina, regenerative actions of GHK-Cu, review (2018)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29986520/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "ghrp-2-ghrp-6",
+   "compound": "GHRP-2 and GHRP-6",
+   "goal": "Other claims",
+   "claim": "Raises growth hormone",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Arvat et al., GHRP-2 and hexarelin in young and elderly adults (1997)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/9285939/",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "ghrp-2-ghrp-6",
+   "compound": "GHRP-2 and GHRP-6",
+   "goal": "Other claims",
+   "claim": "Testing for growth hormone deficiency",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "Approved in Japan as a diagnostic, not in the US",
+   "source": "Kinoshita et al., GHRP-2 test for adult growth hormone deficiency (2013)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/23079545/",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "glutathione",
+   "compound": "Glutathione",
+   "goal": "Skin and hair",
+   "claim": "Skin lightening",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Review of glutathione for skin lightening (2026)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13580517/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "glutathione",
+   "compound": "Glutathione",
+   "goal": "Other claims",
+   "claim": "Parkinson's disease",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Hauser et al., glutathione in Parkinson's disease (2009)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/19230029/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "glutathione",
+   "compound": "Glutathione",
+   "goal": "Longevity and energy",
+   "claim": "Detox and anti-aging",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Review of glutathione in Parkinson's disease (2026)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13050330/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "gonadorelin",
+   "compound": "Gonadorelin",
+   "goal": "Other claims",
+   "claim": "Fertility in hormone deficiency",
+   "level": "moderate",
+   "level_label": "Moderate evidence",
+   "approved": "Formerly FDA-approved (Lutrepulse), discontinued",
+   "source": "Tranoulis et al., pulsatile GnRH in hypothalamic amenorrhea, systematic review, Fertil Steril (2018)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29605411/",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "gonadorelin",
+   "compound": "Gonadorelin",
+   "goal": "Other claims",
+   "claim": "Sperm production in hormone deficiency",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Zhang et al., gonadorelin pump against gonadotropins in men with congenital hypogonadotropic hypogonadism, Am J Mens Health (2019)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/30569789/",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "gonadorelin",
+   "compound": "Gonadorelin",
+   "goal": "Other claims",
+   "claim": "Keeps the testes working on testosterone therapy",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Cretu et al., peptide strategies for testosterone-induced reproductive suppression, review, Front Reprod Health (2026)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/42666625/",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "hexarelin",
+   "compound": "Hexarelin",
+   "goal": "Other claims",
+   "claim": "Raises growth hormone",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Hexarelin-induced GH, cortisol and prolactin release: dose-response study (1996)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/8954038/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "hexarelin",
+   "compound": "Hexarelin",
+   "goal": "Muscle and strength",
+   "claim": "Muscle gain and body composition",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Hexarelin in old dogs: body composition and muscle, J Gerontol (1996)",
+   "source_url": "https://biomed.gerontologyjournals.org/cgi/content/abstract/51/6/B439",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "hexarelin",
+   "compound": "Hexarelin",
+   "goal": "Other claims",
+   "claim": "Heart protection",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "The cardiovascular action of hexarelin, review (2014)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/25278975/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "humanin",
+   "compound": "Humanin",
+   "goal": "Longevity and energy",
+   "claim": "Slows aging",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Yen et al., humanin, lifespan and healthspan in worms, mice and people, Aging (2020)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/32575074/",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "humanin",
+   "compound": "Humanin",
+   "goal": "Other claims",
+   "claim": "Protects the brain",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Hashimoto et al., discovery of humanin in nerve cells, PNAS (2001)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/11371646/",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "igf-1-lr3",
+   "compound": "IGF-1 LR3",
+   "goal": "Muscle and strength",
+   "claim": "Muscle growth",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Francis et al., IGF-I fusion analogues, J Mol Endocrinol (1992)",
+   "source_url": "https://doi.org/10.1677/jme.0.0080213",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "insulin-glargine-lantus",
+   "compound": "Insulin glargine",
+   "goal": "Other claims",
+   "claim": "Blood sugar control",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Lantus",
+   "source": "FDA label: Lantus (insulin glargine), 2019",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/021081s072lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "insulin-glargine-lantus",
+   "compound": "Insulin glargine",
+   "goal": "Muscle and strength",
+   "claim": "Muscle growth",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Trommelen et al., exogenous insulin and muscle protein synthesis, systematic review (2015)",
+   "source_url": "https://doi.org/10.1530/EJE-14-0902",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "insulin-lispro-humalog",
+   "compound": "Insulin lispro",
+   "goal": "Other claims",
+   "claim": "Blood sugar control",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Humalog",
+   "source": "FDA label: Humalog (insulin lispro), 2025",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020563s214,205747s038lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "insulin-lispro-humalog",
+   "compound": "Insulin lispro",
+   "goal": "Muscle and strength",
+   "claim": "Muscle growth",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Trommelen et al., exogenous insulin and muscle protein synthesis, systematic review (2015)",
+   "source_url": "https://doi.org/10.1530/EJE-14-0902",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "khavinson-bioregulator-peptides",
+   "compound": "Bioregulator peptides (Khavinson)",
+   "goal": "Longevity and energy",
+   "claim": "Slower aging",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Vesugen and Pinealon effects on biological age markers (2015)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/26390612/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "khavinson-bioregulator-peptides",
+   "compound": "Bioregulator peptides (Khavinson)",
+   "goal": "Mood and focus",
+   "claim": "Memory and brain health (Pinealon)",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Short peptides and Alzheimer's disease, review (2020)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795577/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "khavinson-bioregulator-peptides",
+   "compound": "Bioregulator peptides (Khavinson)",
+   "goal": "Libido and sexual function",
+   "claim": "Testosterone and male health (Testagen)",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Testagen (KEDG) enters cell nuclei and binds DNA (2011)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/22117547/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "kisspeptin-10",
+   "compound": "Kisspeptin-10",
+   "goal": "Libido and sexual function",
+   "claim": "Raises testosterone",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Yeung et al., 12 days of kisspeptin in healthy men, Eur J Endocrinol (2026)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/42549827/",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "kpv",
+   "compound": "KPV",
+   "goal": "Other claims",
+   "claim": "Calming gut inflammation",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Dalmasso et al., KPV reduces intestinal inflammation in mice (2008)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/18061177/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "kpv",
+   "compound": "KPV",
+   "goal": "Skin and hair",
+   "claim": "Skin inflammation and healing",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "FDA: KPV briefing document, July 2026",
+   "source_url": "https://www.fda.gov/media/193346/download",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "l-carnitine",
+   "compound": "L-Carnitine",
+   "goal": "Other claims",
+   "claim": "Carnitine deficiency",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Carnitor",
+   "source": "DailyMed: Carnitor (levocarnitine) injection label",
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cf801cc4-775e-433d-9d32-e5d9a98981d3",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "l-carnitine",
+   "compound": "L-Carnitine",
+   "goal": "Weight and fat loss",
+   "claim": "Fat loss",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Pooyandjoo et al., L-carnitine and weight loss, meta-analysis (2016)",
+   "source_url": "https://europepmc.org/article/MED/27335245",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "letrozole-femara",
+   "compound": "Letrozole",
+   "goal": "Other claims",
+   "claim": "Breast cancer treatment",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Femara",
+   "source": "Femara (letrozole) prescribing information, FDA",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/020726s033lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "letrozole-femara",
+   "compound": "Letrozole",
+   "goal": "Other claims",
+   "claim": "Ovulation for fertility",
+   "level": "moderate",
+   "level_label": "Moderate evidence",
+   "approved": "",
+   "source": "Legro RS et al. Letrozole versus clomiphene for infertility in the polycystic ovary syndrome. N Engl J Med 2014",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/25006718/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "letrozole-femara",
+   "compound": "Letrozole",
+   "goal": "Muscle and strength",
+   "claim": "Higher testosterone in men",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Short-term Effects of Aromatase Inhibition in Obese Men (NCT00138710), ClinicalTrials.gov",
+   "source_url": "https://clinicaltrials.gov/study/NCT00138710",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "leuprolide-lupron",
+   "compound": "Leuprolide",
+   "goal": "Other claims",
+   "claim": "Advanced prostate cancer",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Lupron Depot, Eligard, Camcevi",
+   "source": "DailyMed: Lupron Depot (leuprolide acetate) for advanced prostate cancer, 2026",
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cbc8f94e-7330-4465-05ad-16d64493a5dd",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "leuprolide-lupron",
+   "compound": "Leuprolide",
+   "goal": "Other claims",
+   "claim": "Endometriosis and fibroids",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Lupron Depot",
+   "source": "DailyMed: Lupron Depot 1-month for endometriosis and fibroids, 2025",
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00c486b0-bd7b-4898-834d-8c656e5e73cb",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "leuprolide-lupron",
+   "compound": "Leuprolide",
+   "goal": "Other claims",
+   "claim": "Early puberty in children",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Lupron Depot-Ped, Fensolvi",
+   "source": "DailyMed: Lupron Depot-Ped (leuprolide acetate) label, 2025",
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e99f47d2-da10-3127-ecb3-e5d942ae6e81",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "levothyroxine-synthroid",
+   "compound": "Levothyroxine",
+   "goal": "Other claims",
+   "claim": "Treating hypothyroidism",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Synthroid",
+   "source": "Synthroid (levothyroxine) label, DailyMed",
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=059238f6-085b-4bba-b382-9e69d1d7eeb8",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "levothyroxine-synthroid",
+   "compound": "Levothyroxine",
+   "goal": "Weight and fat loss",
+   "claim": "Weight loss",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Synthroid (levothyroxine) label, DailyMed",
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=059238f6-085b-4bba-b382-9e69d1d7eeb8",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "levothyroxine-synthroid",
+   "compound": "Levothyroxine",
+   "goal": "Longevity and energy",
+   "claim": "More energy, less tiredness",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Stott DJ et al. Thyroid hormone therapy for older adults with subclinical hypothyroidism. N Engl J Med 2017",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/28402245/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "liothyronine-cytomel",
+   "compound": "Liothyronine",
+   "goal": "Other claims",
+   "claim": "Treating hypothyroidism",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Cytomel",
+   "source": "Cytomel (liothyronine) label, DailyMed",
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51452b31-ff68-4e0c-b982-c15502ebf1d3",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "liothyronine-cytomel",
+   "compound": "Liothyronine",
+   "goal": "Weight and fat loss",
+   "claim": "Fat loss",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Cytomel (liothyronine) label, DailyMed",
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51452b31-ff68-4e0c-b982-c15502ebf1d3",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "liothyronine-cytomel",
+   "compound": "Liothyronine",
+   "goal": "Mood and focus",
+   "claim": "Boosting antidepressants",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Aronson R et al. Triiodothyronine augmentation in the treatment of refractory depression: a meta-analysis. Arch Gen Psychiatry 1996",
+   "source_url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/497983",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "lipotropic-injections",
+   "compound": "Lipotropic injections (MIC, Lipo-C)",
+   "goal": "Weight and fat loss",
+   "claim": "Fat loss",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Mayo Clinic: are vitamin B12 injections helpful for weight loss?",
+   "source_url": "https://www.mayoclinic.org/healthy-lifestyle/weight-loss/expert-answers/vitamin-b12-injections/faq-20058145",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "lipotropic-injections",
+   "compound": "Lipotropic injections (MIC, Lipo-C)",
+   "goal": "Longevity and energy",
+   "claim": "More energy",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Mayo Clinic: are vitamin B12 injections helpful for weight loss?",
+   "source_url": "https://www.mayoclinic.org/healthy-lifestyle/weight-loss/expert-answers/vitamin-b12-injections/faq-20058145",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "liraglutide",
+   "compound": "Liraglutide",
+   "goal": "Weight and fat loss",
+   "claim": "Weight loss",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Saxenda",
+   "source": "FDA label: Saxenda (liraglutide), 2026",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/206321s025lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "liraglutide",
+   "compound": "Liraglutide",
+   "goal": "Other claims",
+   "claim": "Blood sugar control and heart risk",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Victoza",
+   "source": "FDA label: Victoza (liraglutide), 2025",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022341s046lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "liraglutide",
+   "compound": "Liraglutide",
+   "goal": "Other claims",
+   "claim": "Fewer migraine days",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Braca et al., liraglutide for migraine in obesity, pilot study, Headache (2025)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/40525593/",
+   "checked": "2026-12-12"
+  },
+  {
+   "slug": "ll-37",
+   "compound": "LL-37",
+   "goal": "Recovery and healing",
+   "claim": "Wound healing",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Mahlapuu et al., HEAL LL-37 phase 2b trial in venous leg ulcers (2021)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/34687253/",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "maritide-maridebart-cafraglutide",
+   "compound": "Maridebart cafraglutide",
+   "goal": "Weight and fat loss",
+   "claim": "Weight loss",
+   "level": "moderate",
+   "level_label": "Moderate evidence",
+   "approved": "Not approved anywhere",
+   "source": "Jastreboff et al., once-monthly maridebart cafraglutide for obesity, phase 2, NEJM (2025)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/40549887/",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "maritide-maridebart-cafraglutide",
+   "compound": "Maridebart cafraglutide",
+   "goal": "Other claims",
+   "claim": "Blood sugar control",
+   "level": "moderate",
+   "level_label": "Moderate evidence",
+   "approved": "Not approved anywhere",
+   "source": "Jastreboff et al., once-monthly maridebart cafraglutide for obesity, phase 2, NEJM (2025)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/40549887/",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "mazdutide",
+   "compound": "Mazdutide",
+   "goal": "Weight and fat loss",
+   "claim": "Weight loss",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "Approved in China, not in the US",
+   "source": "Gao et al., the GLORY-2 randomized clinical trial, JAMA (2026)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/42251595/",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "melanotan-ii",
+   "compound": "Melanotan II",
+   "goal": "Skin and hair",
+   "claim": "Tanning",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Dorr et al., Melanotan II pilot phase I study (1996)",
+   "source_url": "https://experts.arizona.edu/en/publications/evaluation-of-melanotan-ii-a-superpotent-cyclic-melanotropic-pept/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "melanotan-ii",
+   "compound": "Melanotan II",
+   "goal": "Libido and sexual function",
+   "claim": "Erections and sexual desire",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Wessells et al., Melanotan II in erectile dysfunction, J Urol (1998)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/9679884/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "menotropins-menopur",
+   "compound": "Menotropins",
+   "goal": "Other claims",
+   "claim": "Egg development for IVF",
+   "level": "moderate",
+   "level_label": "Moderate evidence",
+   "approved": "FDA: Menopur",
+   "source": "Menopur (menotropins) prescribing information, FDA",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2014/021663s014lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "menotropins-menopur",
+   "compound": "Menotropins",
+   "goal": "Other claims",
+   "claim": "Sperm production in men",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Study of hCG followed by hMG in 13 men with hypogonadotropic hypogonadism (1985), PubMed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/3928676/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "mesterolone-proviron",
+   "compound": "Mesterolone",
+   "goal": "Other claims",
+   "claim": "Treating male infertility",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Mesterolone and idiopathic male infertility: a double-blind study. WHO Task Force on the Diagnosis and Treatment of Infertility (1989)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/2680994/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "mesterolone-proviron",
+   "compound": "Mesterolone",
+   "goal": "Libido and sexual function",
+   "claim": "Libido and sexual function",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Double-blind group comparative study of testosterone undecanoate and mesterolone in hypogonadal male patients (J Endocrinol Invest 1980)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/7000879/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "mesterolone-proviron",
+   "compound": "Mesterolone",
+   "goal": "Mood and focus",
+   "claim": "Better mood and drive",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "The effects of mesterolone, a male sex hormone in depressed patients (a double blind controlled study) (1984)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/6431212/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "metformin-glucophage",
+   "compound": "Metformin",
+   "goal": "Other claims",
+   "claim": "Blood sugar control in type 2 diabetes",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Glucophage",
+   "source": "Glucophage (metformin) prescribing information, FDA",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2008/020357s031,021202s016lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "metformin-glucophage",
+   "compound": "Metformin",
+   "goal": "Weight and fat loss",
+   "claim": "Weight loss",
+   "level": "moderate",
+   "level_label": "Moderate evidence",
+   "approved": "",
+   "source": "Diabetes Prevention Program Research Group. Long-term safety, tolerability, and weight loss associated with metformin in the Diabetes Prevention Program Outcomes Study. Diabetes Care 2012",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3308305",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "metformin-glucophage",
+   "compound": "Metformin",
+   "goal": "Longevity and energy",
+   "claim": "Anti-aging and longer life",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Mohammed I et al. A critical review of the evidence that metformin is a putative anti-aging drug that enhances healthspan and extends lifespan. Front Endocrinol 2021",
+   "source_url": "https://www.frontiersin.org/articles/10.3389/fendo.2021.718942",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "metformin-glucophage",
+   "compound": "Metformin",
+   "goal": "Other claims",
+   "claim": "Ovulation and pregnancy with PCOS",
+   "level": "moderate",
+   "level_label": "Moderate evidence",
+   "approved": "",
+   "source": "Sharpe et al., metformin for ovulation induction in PCOS, Cochrane Review (2019)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/31845767/",
+   "checked": "2026-12-12"
+  },
+  {
+   "slug": "methandrostenolone-dianabol",
+   "compound": "Methandrostenolone",
+   "goal": "Muscle and strength",
+   "claim": "Fast muscle and strength gains",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Effects of methandienone on the performance and body composition of men undergoing athletic training (Clin Sci 1981)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/7018798/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "methandrostenolone-dianabol",
+   "compound": "Methandrostenolone",
+   "goal": "Weight and fat loss",
+   "claim": "Weight gain",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Anabolic effects of methandienone in men undergoing athletic training (Lancet 1976)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/61389/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "methasterone-superdrol",
+   "compound": "Methasterone",
+   "goal": "Muscle and strength",
+   "claim": "Rapid muscle and strength gains",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Androgenic anabolic steroid-induced liver injury: two case reports and a comprehensive review of the literature (BMJ Open Gastroenterol 2020)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7678230/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "methenolone-primobolan",
+   "compound": "Methenolone",
+   "goal": "Muscle and strength",
+   "claim": "Lean mass gain",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Metabolic effects of anabolic steroids (Wien Med Wochenschr 1993)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/8256449/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "methenolone-primobolan",
+   "compound": "Methenolone",
+   "goal": "Recovery and healing",
+   "claim": "Recovery after surgery or illness",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Clinical studies on the effect of anabolic steroids in the therapy of cervix cancer. 1. Effect on protein metabolism in extensive pannysterectomy (Folia Endocrinol Jpn 1967)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/5626430/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "methylene-blue-provayblue",
+   "compound": "Methylene blue",
+   "goal": "Other claims",
+   "claim": "Treating methemoglobinemia",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "FDA: ProvayBlue, accelerated approval",
+   "source": "ProvayBlue (methylene blue) prescribing information, FDA",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/204630Orig1s023correctedlbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "methylene-blue-provayblue",
+   "compound": "Methylene blue",
+   "goal": "Mood and focus",
+   "claim": "Memory and focus",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Rodriguez P et al. Multimodal randomized functional MR imaging of the effects of methylene blue in the human brain. Radiology 2016",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/27351678/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "methylene-blue-provayblue",
+   "compound": "Methylene blue",
+   "goal": "Longevity and energy",
+   "claim": "Energy and anti-aging",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Rojas JC et al. Neurometabolic mechanisms for memory enhancement and neuroprotection of methylene blue. Prog Neurobiol 2012",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/22067440/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "methylene-blue-provayblue",
+   "compound": "Methylene blue",
+   "goal": "Other claims",
+   "claim": "Low back pain from a worn disc (injected into the disc by a specialist)",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Kallewaard et al., methylene blue for disc-related low back pain, Pain (2019)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/30730862/",
+   "checked": "2026-12-12"
+  },
+  {
+   "slug": "mots-c",
+   "compound": "MOTS-c",
+   "goal": "Weight and fat loss",
+   "claim": "Fat loss and insulin sensitivity",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Lee et al., MOTS-c reduces obesity and insulin resistance, Cell Metab (2015)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/25738459/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "mots-c",
+   "compound": "MOTS-c",
+   "goal": "Longevity and energy",
+   "claim": "Energy and healthy aging",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Lee et al., MOTS-c reduces obesity and insulin resistance, Cell Metab (2015)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/25738459/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "nad",
+   "compound": "NAD+",
+   "goal": "Longevity and energy",
+   "claim": "Anti-aging and energy",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Review of IV NAD+ in wellness care (2026)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13601825/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "nad",
+   "compound": "NAD+",
+   "goal": "Other claims",
+   "claim": "Addiction recovery",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Braidy et al., NAD+ in addiction, review (2020)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7278809/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "nad",
+   "compound": "NAD+",
+   "goal": "Mood and focus",
+   "claim": "Focus and mental clarity",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Review of IV NAD+ in wellness care (2026)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13601825/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "nandrolone-deca",
+   "compound": "Nandrolone",
+   "goal": "Muscle and strength",
+   "claim": "Lean mass and strength",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Anabolic effects of nandrolone decanoate in patients receiving dialysis: a randomized controlled trial (JAMA 1999)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/10208142/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "nandrolone-deca",
+   "compound": "Nandrolone",
+   "goal": "Other claims",
+   "claim": "Raising red blood cells in anemia",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "FDA: accepted use for certain anemias",
+   "source": "Effects of nandrolone decanoate on lean body mass and anemia in adults with chronic kidney disease: a systematic review and meta-analysis (Endocrine 2026)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13558390/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "nandrolone-deca",
+   "compound": "Nandrolone",
+   "goal": "Recovery and healing",
+   "claim": "Joint and tendon healing",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Anabolic Steroids Reduce Muscle Degeneration Associated With Rotator Cuff Tendon Release in Sheep (Am J Sports Med 2015)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/26304962/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "orforglipron",
+   "compound": "Orforglipron",
+   "goal": "Weight and fat loss",
+   "claim": "Weight loss",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Foundayo",
+   "source": "FDA: Foundayo (orforglipron) approval letter, NDA 220934 (2026)",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220934Orig1s000ltr.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "orforglipron",
+   "compound": "Orforglipron",
+   "goal": "Other claims",
+   "claim": "Blood sugar control",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Foundayo",
+   "source": "FDA: FDA approves new oral GLP-1 treatment for type 2 diabetes mellitus (Foundayo, December 11, 2026)",
+   "source_url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-oral-glp-1-treatment-type-2-diabetes-mellitus",
+   "checked": "2026-12-11"
+  },
+  {
+   "slug": "oxandrolone-anavar",
+   "compound": "Oxandrolone",
+   "goal": "Muscle and strength",
+   "claim": "Weight and lean mass gain",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "Formerly FDA-approved; withdrawn in 2023",
+   "source": "FDA notice of withdrawal of approval, Oxandrin (oxandrolone) tablets, NDA 013718 (2023)",
+   "source_url": "https://www.regulations.gov/document/FDA-2023-N-2226-0001",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "oxandrolone-anavar",
+   "compound": "Oxandrolone",
+   "goal": "Recovery and healing",
+   "claim": "Faster recovery after burns or injury",
+   "level": "moderate",
+   "level_label": "Moderate evidence",
+   "approved": "",
+   "source": "The efficacy and safety of androgen analog oxandrolone in improving clinical outcomes in burn patients: a systematic review and meta-analysis (Front Med 2025)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12370634/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "oxandrolone-anavar",
+   "compound": "Oxandrolone",
+   "goal": "Weight and fat loss",
+   "claim": "Fat loss with muscle retention",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "The efficacy and safety of androgen analog oxandrolone in improving clinical outcomes in burn patients: a systematic review and meta-analysis (Front Med 2025)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12370634/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "oxymetholone-anadrol",
+   "compound": "Oxymetholone",
+   "goal": "Other claims",
+   "claim": "Treating anemia",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "FDA: Anadrol-50",
+   "source": "Oxymetholone-Associated Cholestatic Drug-Induced Liver Injury With Profound Hyperbilirubinaemia (Case Rep Hepatol 2026)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13563310/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "oxymetholone-anadrol",
+   "compound": "Oxymetholone",
+   "goal": "Muscle and strength",
+   "claim": "Weight and muscle gain",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Double-blind, randomized, placebo-controlled phase III trial of oxymetholone for the treatment of HIV wasting (AIDS 2003)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/12646793/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "oxytocin",
+   "compound": "Oxytocin",
+   "goal": "Mood and focus",
+   "claim": "Social skills in autism",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Sikich et al., intranasal oxytocin in children and adolescents with autism, NEJM (2021)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/34644471/",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "oxytocin",
+   "compound": "Oxytocin",
+   "goal": "Weight and fat loss",
+   "claim": "Weight loss",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Plessow et al., intranasal oxytocin for obesity, NEJM Evidence (2024)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/38815173/",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "oxytocin",
+   "compound": "Oxytocin",
+   "goal": "Other claims",
+   "claim": "Long-lasting pain, including back pain",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Mekhael et al., oxytocin for pain management, meta-analysis, Canadian Journal of Pain (2023)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37205278/",
+   "checked": "2026-12-12"
+  },
+  {
+   "slug": "p21-p021",
+   "compound": "P21",
+   "goal": "Mood and focus",
+   "claim": "Memory and cognition",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Baazaoui and Iqbal, review of P021 (2022)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9599095/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "peg-mgf",
+   "compound": "PEG-MGF",
+   "goal": "Muscle and strength",
+   "claim": "Muscle growth and repair",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Fornaro et al., MGF peptide has no apparent effect on muscle cells, Am J Physiol Endocrinol Metab (2014)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/24253050/",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "pramlintide-symlin",
+   "compound": "Pramlintide",
+   "goal": "Other claims",
+   "claim": "Blood sugar control with mealtime insulin",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Symlin (discontinued)",
+   "source": "DailyMed: SymlinPen (pramlintide acetate) label",
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4aea30ff-eb0d-45c1-b114-3127966328ff",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "retatrutide",
+   "compound": "Retatrutide",
+   "goal": "Weight and fat loss",
+   "claim": "Weight loss",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "",
+   "source": "Jastreboff et al., TRIUMPH-1, NEJM (2026)",
+   "source_url": "https://doi.org/10.1056/NEJMoa2604169",
+   "checked": "2026-12-12"
+  },
+  {
+   "slug": "retatrutide",
+   "compound": "Retatrutide",
+   "goal": "Recovery and healing",
+   "claim": "Knee arthritis pain",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "",
+   "source": "Schnitzer et al., retatrutide for knee osteoarthritis pain (TRIUMPH-4 and TRIUMPH-1-OA), NEJM (2026)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/43001755/",
+   "checked": "2026-12-12"
+  },
+  {
+   "slug": "retatrutide",
+   "compound": "Retatrutide",
+   "goal": "Sleep",
+   "claim": "Obstructive sleep apnea",
+   "level": "moderate",
+   "level_label": "Moderate evidence",
+   "approved": "",
+   "source": "Jastreboff et al., TRIUMPH-1, NEJM (2026)",
+   "source_url": "https://doi.org/10.1056/NEJMoa2604169",
+   "checked": "2026-12-12"
+  },
+  {
+   "slug": "selank",
+   "compound": "Selank",
+   "goal": "Mood and focus",
+   "claim": "Less anxiety",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Selank in generalized anxiety disorder (2008)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/18454096/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "selank",
+   "compound": "Selank",
+   "goal": "Mood and focus",
+   "claim": "Focus and memory",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Journal of Clinical Pharmacology review of Russian peptides sold in the US (2021)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/34396551/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "semaglutide",
+   "compound": "Semaglutide",
+   "goal": "Weight and fat loss",
+   "claim": "Weight loss",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Wegovy",
+   "source": "FDA label: Wegovy (semaglutide), 2026",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s030lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "semaglutide",
+   "compound": "Semaglutide",
+   "goal": "Other claims",
+   "claim": "Blood sugar control",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Ozempic",
+   "source": "FDA label: Ozempic (semaglutide), 2026",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209637Orig1s039lbl.pdf",
+   "checked": "2026-12-12"
+  },
+  {
+   "slug": "semaglutide",
+   "compound": "Semaglutide",
+   "goal": "Other claims",
+   "claim": "Lower heart attack and stroke risk",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Wegovy",
+   "source": "FDA label: Wegovy (semaglutide), 2026",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s030lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "semaglutide",
+   "compound": "Semaglutide",
+   "goal": "Other claims",
+   "claim": "Slower kidney disease in type 2 diabetes",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Ozempic",
+   "source": "FDA label: Ozempic (semaglutide), 2026",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209637Orig1s039lbl.pdf",
+   "checked": "2026-12-12"
+  },
+  {
+   "slug": "semaglutide",
+   "compound": "Semaglutide",
+   "goal": "Other claims",
+   "claim": "Fatty liver disease (MASH)",
+   "level": "moderate",
+   "level_label": "Moderate evidence",
+   "approved": "FDA: Wegovy, accelerated approval",
+   "source": "FDA label: Wegovy (semaglutide), 2026",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s030lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "semaglutide",
+   "compound": "Semaglutide",
+   "goal": "Other claims",
+   "claim": "Less alcohol craving",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Hendershot et al., semaglutide in alcohol use disorder, JAMA Psychiatry (2025)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39937469/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "semaglutide",
+   "compound": "Semaglutide",
+   "goal": "Other claims",
+   "claim": "Heart failure symptoms with obesity",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "",
+   "source": "Kosiborod et al., semaglutide in heart failure with obesity (STEP-HFpEF), NEJM (2023)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37622681/",
+   "checked": "2026-12-12"
+  },
+  {
+   "slug": "semaglutide",
+   "compound": "Semaglutide",
+   "goal": "Recovery and healing",
+   "claim": "Knee arthritis pain",
+   "level": "moderate",
+   "level_label": "Moderate evidence",
+   "approved": "",
+   "source": "Bliddal et al., semaglutide in knee osteoarthritis with obesity (STEP 9), NEJM (2024)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39476339/",
+   "checked": "2026-12-12"
+  },
+  {
+   "slug": "semax",
+   "compound": "Semax",
+   "goal": "Mood and focus",
+   "claim": "Focus and memory",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Ashmarin et al., Semax: 15 years of design and study (1997)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/9173745/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "semax",
+   "compound": "Semax",
+   "goal": "Other claims",
+   "claim": "Stroke recovery",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Gusev et al., Semax after stroke (2018)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29798983/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "sermorelin",
+   "compound": "Sermorelin",
+   "goal": "Longevity and energy",
+   "claim": "Anti-aging",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Khorram et al., GHRH analog in age-advanced men and women (1997)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/9141536/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "sermorelin",
+   "compound": "Sermorelin",
+   "goal": "Muscle and strength",
+   "claim": "Muscle growth",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Khorram et al., GHRH analog in age-advanced men and women (1997)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/9141536/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "sermorelin",
+   "compound": "Sermorelin",
+   "goal": "Sleep",
+   "claim": "Deeper sleep",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Effects of single nightly GHRH (1-29) injections in healthy elderly men (1997)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/9005976/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "setmelanotide-imcivree",
+   "compound": "Setmelanotide",
+   "goal": "Weight and fat loss",
+   "claim": "Weight loss in rare genetic or hypothalamic obesity",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Imcivree",
+   "source": "DailyMed: Imcivree (setmelanotide) label, 2026",
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=70c3ccf7-4df0-4c75-ba07-fede9970c8d9",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "setmelanotide-imcivree",
+   "compound": "Setmelanotide",
+   "goal": "Weight and fat loss",
+   "claim": "Weight loss in common obesity",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "DailyMed: Imcivree (setmelanotide) label, 2026",
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=70c3ccf7-4df0-4c75-ba07-fede9970c8d9",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "sildenafil-viagra",
+   "compound": "Sildenafil",
+   "goal": "Libido and sexual function",
+   "claim": "Erectile dysfunction",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Viagra",
+   "source": "Viagra (sildenafil) prescribing information, FDA",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/020895s048lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "sildenafil-viagra",
+   "compound": "Sildenafil",
+   "goal": "Other claims",
+   "claim": "Pulmonary arterial hypertension",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Revatio",
+   "source": "Revatio (sildenafil) prescribing information, FDA",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/203109s016lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "sildenafil-viagra",
+   "compound": "Sildenafil",
+   "goal": "Libido and sexual function",
+   "claim": "Sexual arousal in women",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Basson R et al. Efficacy and safety of sildenafil citrate in women with sexual dysfunction associated with female sexual arousal disorder. J Womens Health Gend Based Med 2002",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/12150499/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "slu-pp-332",
+   "compound": "SLU-PP-332",
+   "goal": "Other claims",
+   "claim": "Exercise endurance (exercise mimic)",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Billon C et al. Synthetic ERRalpha/beta/gamma agonist induces an ERRalpha-dependent acute aerobic exercise response and enhances exercise capacity. ACS Chem Biol 2023",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11584170",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "slu-pp-332",
+   "compound": "SLU-PP-332",
+   "goal": "Weight and fat loss",
+   "claim": "Fat loss",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Billon C et al. A synthetic ERR agonist alleviates metabolic syndrome. J Pharmacol Exp Ther 2024",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37739806/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "somatropin-hgh",
+   "compound": "Somatropin",
+   "goal": "Other claims",
+   "claim": "Growth hormone deficiency",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Genotropin and other brands",
+   "source": "DailyMed: Genotropin (somatropin) label",
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ffebf88b-d257-4542-9808-74d9b7167765",
+   "checked": "2026-12-12"
+  },
+  {
+   "slug": "somatropin-hgh",
+   "compound": "Somatropin",
+   "goal": "Muscle and strength",
+   "claim": "Muscle in HIV wasting",
+   "level": "moderate",
+   "level_label": "Moderate evidence",
+   "approved": "FDA: Serostim",
+   "source": "DailyMed: Serostim (somatropin) label",
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=62b01d29-90f0-45b2-a0c4-3a750ba36c8a",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "somatropin-hgh",
+   "compound": "Somatropin",
+   "goal": "Muscle and strength",
+   "claim": "Muscle growth in healthy adults",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Liu et al., growth hormone in the healthy elderly, systematic review (2007)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/17227934/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "somatropin-hgh",
+   "compound": "Somatropin",
+   "goal": "Weight and fat loss",
+   "claim": "Fat loss",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Liu et al., growth hormone in the healthy elderly, systematic review (2007)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/17227934/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "somatropin-hgh",
+   "compound": "Somatropin",
+   "goal": "Longevity and energy",
+   "claim": "Anti-aging",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Liu et al., growth hormone in the healthy elderly, systematic review (2007)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/17227934/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "stanozolol-winstrol",
+   "compound": "Stanozolol",
+   "goal": "Other claims",
+   "claim": "Preventing hereditary angioedema attacks",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "Formerly FDA-approved; discontinued in the US",
+   "source": "Hereditary angioedema: Safety of long-term stanozolol therapy (J Allergy Clin Immunol 2007)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/17765757/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "stanozolol-winstrol",
+   "compound": "Stanozolol",
+   "goal": "Muscle and strength",
+   "claim": "Lean, dry muscle",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Metabolic effects of anabolic steroids (Wien Med Wochenschr 1993)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/8256449/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "survodutide",
+   "compound": "Survodutide",
+   "goal": "Weight and fat loss",
+   "claim": "Weight loss",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "",
+   "source": "le Roux et al., survodutide in adults with obesity (SYNCHRONIZE-1), NEJM (2026)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/42253238/",
+   "checked": "2026-12-08"
+  },
+  {
+   "slug": "tadalafil-cialis",
+   "compound": "Tadalafil",
+   "goal": "Libido and sexual function",
+   "claim": "Erectile dysfunction",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Cialis",
+   "source": "Cialis (tadalafil) prescribing information, FDA",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2016/021368s027lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "tadalafil-cialis",
+   "compound": "Tadalafil",
+   "goal": "Other claims",
+   "claim": "Enlarged prostate symptoms",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Cialis",
+   "source": "Cialis (tadalafil) prescribing information, FDA",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2016/021368s027lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "tadalafil-cialis",
+   "compound": "Tadalafil",
+   "goal": "Other claims",
+   "claim": "Pulmonary arterial hypertension",
+   "level": "moderate",
+   "level_label": "Moderate evidence",
+   "approved": "FDA: Adcirca",
+   "source": "Adcirca (tadalafil) prescribing information, Lilly",
+   "source_url": "https://uspl.lilly.com/adcirca/adcirca.html",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "tamoxifen-nolvadex",
+   "compound": "Tamoxifen",
+   "goal": "Other claims",
+   "claim": "Breast cancer treatment and risk reduction",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Soltamox and generics",
+   "source": "DailyMed: Soltamox (tamoxifen citrate) label",
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e6ff055-590c-41e6-9530-1fdf04cdbd02",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "tamoxifen-nolvadex",
+   "compound": "Tamoxifen",
+   "goal": "Other claims",
+   "claim": "Preventing male breast growth",
+   "level": "moderate",
+   "level_label": "Moderate evidence",
+   "approved": "",
+   "source": "Boccardo F et al. Evaluation of tamoxifen and anastrozole in the prevention of gynecomastia and breast pain induced by bicalutamide monotherapy of prostate cancer. J Clin Oncol 2005",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/15681525/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "tamoxifen-nolvadex",
+   "compound": "Tamoxifen",
+   "goal": "Muscle and strength",
+   "claim": "Higher testosterone in men",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Chua ME et al. Revisiting oestrogen antagonists (clomiphene or tamoxifen) as medical empiric therapy for idiopathic male infertility: a meta-analysis. Andrology 2013",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/23970453/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "tb-500",
+   "compound": "TB-500",
+   "goal": "Recovery and healing",
+   "claim": "Injury and wound healing",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Kleinman and Sosne, thymosin beta-4 in dermal healing, review (2012)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/23050815/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "tb-500",
+   "compound": "TB-500",
+   "goal": "Skin and hair",
+   "claim": "Hair growth",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Philp et al., thymosin beta 4 induces hair growth (2007)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/17947589/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "teriparatide-forteo",
+   "compound": "Teriparatide",
+   "goal": "Other claims",
+   "claim": "Fewer bone fractures in osteoporosis",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Forteo",
+   "source": "DailyMed: Forteo (teriparatide) label, 2026",
+   "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aae667c5-381f-4f92-93df-2ed6158d07b0",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "tesamorelin",
+   "compound": "Tesamorelin",
+   "goal": "Weight and fat loss",
+   "claim": "Belly fat loss",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Egrifta",
+   "source": "FDA label: Egrifta WR (tesamorelin), 2025",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022505s020lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "tesamorelin",
+   "compound": "Tesamorelin",
+   "goal": "Mood and focus",
+   "claim": "Memory and focus",
+   "level": "moderate",
+   "level_label": "Moderate evidence",
+   "approved": "",
+   "source": "Baker et al., growth hormone-releasing hormone and cognition, Archives of Neurology (2012)",
+   "source_url": "https://doi.org/10.1001/archneurol.2012.1970",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "tesamorelin",
+   "compound": "Tesamorelin",
+   "goal": "Muscle and strength",
+   "claim": "Muscle growth",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "FDA label: Egrifta WR (tesamorelin), 2025",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022505s020lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "tesofensine",
+   "compound": "Tesofensine",
+   "goal": "Weight and fat loss",
+   "claim": "Weight loss",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Astrup A et al. Effect of tesofensine on bodyweight loss, body composition, and quality of life in obese patients: a randomised, double-blind, placebo-controlled trial. Lancet 2008",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/18950853/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "testosterone-trt",
+   "compound": "Testosterone (TRT)",
+   "goal": "Other claims",
+   "claim": "Treating low testosterone",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: testosterone products",
+   "source": "Testosterone Replacement Therapy (TRT), Washington State Health Care Authority",
+   "source_url": "https://www.hca.wa.gov/assets/billers-and-providers/androgenic-testosterone.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "testosterone-trt",
+   "compound": "Testosterone (TRT)",
+   "goal": "Muscle and strength",
+   "claim": "Muscle growth and strength",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "The effects of supraphysiologic doses of testosterone on muscle size and strength in normal men (NEJM 1996)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/8637535/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "testosterone-trt",
+   "compound": "Testosterone (TRT)",
+   "goal": "Libido and sexual function",
+   "claim": "Better libido and sexual function",
+   "level": "moderate",
+   "level_label": "Moderate evidence",
+   "approved": "",
+   "source": "Lessons From the Testosterone Trials (Endocrine Reviews 2018)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29522088/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "testosterone-trt",
+   "compound": "Testosterone (TRT)",
+   "goal": "Mood and focus",
+   "claim": "Better mood and sharper thinking",
+   "level": "moderate",
+   "level_label": "Moderate evidence",
+   "approved": "",
+   "source": "Lessons From the Testosterone Trials (Endocrine Reviews 2018)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29522088/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "testosterone-trt",
+   "compound": "Testosterone (TRT)",
+   "goal": "Other claims",
+   "claim": "Fewer bone fractures",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Snyder et al., testosterone treatment and fractures (TRAVERSE), NEJM (2024)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/38231621/",
+   "checked": "2026-12-12"
+  },
+  {
+   "slug": "thymosin-alpha-1",
+   "compound": "Thymosin Alpha 1",
+   "goal": "Other claims",
+   "claim": "Immune support in serious infection",
+   "level": "none",
+   "level_label": "No good evidence",
+   "approved": "",
+   "source": "Wu et al., thymosin alpha 1 in sepsis, BMJ (2025)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39814420/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "thymosin-alpha-1",
+   "compound": "Thymosin Alpha 1",
+   "goal": "Other claims",
+   "claim": "Hepatitis B treatment",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "Approved for hepatitis B in some countries, not in the US",
+   "source": "Cochrane review, thymosin alpha 1 for hepatitis B (2026)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/42713852/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "tirzepatide",
+   "compound": "Tirzepatide",
+   "goal": "Weight and fat loss",
+   "claim": "Weight loss",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Zepbound",
+   "source": "FDA label: Zepbound (tirzepatide), 2026",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806Orig1s050lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "tirzepatide",
+   "compound": "Tirzepatide",
+   "goal": "Sleep",
+   "claim": "Obstructive sleep apnea",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Zepbound",
+   "source": "FDA label: Zepbound (tirzepatide), 2026",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806Orig1s050lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "tirzepatide",
+   "compound": "Tirzepatide",
+   "goal": "Other claims",
+   "claim": "Blood sugar control",
+   "level": "strong",
+   "level_label": "Strong evidence",
+   "approved": "FDA: Mounjaro",
+   "source": "FDA label: Zepbound (tirzepatide), 2026",
+   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806Orig1s050lbl.pdf",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "tirzepatide",
+   "compound": "Tirzepatide",
+   "goal": "Other claims",
+   "claim": "Heart failure symptoms with obesity",
+   "level": "moderate",
+   "level_label": "Moderate evidence",
+   "approved": "",
+   "source": "Packer et al., tirzepatide for heart failure with obesity (SUMMIT), NEJM (2025)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39555826/",
+   "checked": "2026-12-12"
+  },
+  {
+   "slug": "trenbolone",
+   "compound": "Trenbolone",
+   "goal": "Muscle and strength",
+   "claim": "Muscle growth",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Anabolic Implants Varying in Hormone Type and Concentration Influence Performance, Feeding Behavior, Carcass Characteristics (Animals 2021)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8300420/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "trenbolone",
+   "compound": "Trenbolone",
+   "goal": "Weight and fat loss",
+   "claim": "Fat loss while gaining muscle",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "Effect of an implant of trenbolone acetate and estradiol on growth, feed efficiency, and carcass composition of Holstein and beef steers (J Anim Sci 1991)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/1808166/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "trestolone-ment",
+   "compound": "Trestolone",
+   "goal": "Other claims",
+   "claim": "Male contraception",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "Evidence for tissue selectivity of the synthetic androgen 7 alpha-methyl-19-nortestosterone in hypogonadal men (J Clin Endocrinol Metab 2003)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/12788888/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "trestolone-ment",
+   "compound": "Trestolone",
+   "goal": "Libido and sexual function",
+   "claim": "Libido and sexual function",
+   "level": "limited",
+   "level_label": "Limited evidence",
+   "approved": "",
+   "source": "7Alpha-methyl-19-nortestosterone maintains sexual behavior and mood in hypogonadal men (J Clin Endocrinol Metab 1999)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/10522995/",
+   "checked": "2026-11-24"
+  },
+  {
+   "slug": "trestolone-ment",
+   "compound": "Trestolone",
+   "goal": "Muscle and strength",
+   "claim": "Strong muscle growth",
+   "level": "preclinical",
+   "level_label": "Preclinical only",
+   "approved": "",
+   "source": "7alpha-methyl-19-nortestosterone vs. testosterone implants for hypogonadal osteoporosis: a preclinical study in the aged male orchidectomized rat model (Int J Androl 2011)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3204340/",
+   "checked": "2026-11-24"
+  }
+ ],
+ "timeline": [
+  {
+   "shown": "December 11, 2026",
+   "date": "2026-12-11",
+   "text": "FDA approved Foundayo (orforglipron) to improve blood sugar control in adults with type 2 diabetes, alongside diet and exercise. It was already approved for weight management.",
+   "compounds": [
+    "Orforglipron"
+   ],
+   "slugs": [
+    "orforglipron"
+   ],
+   "sources": [
+    [
+     "FDA: FDA approves new oral GLP-1 treatment for type 2 diabetes mellitus (Foundayo, December 11, 2026)",
+     "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-oral-glp-1-treatment-type-2-diabetes-mellitus"
+    ],
+    [
+     "Lilly: FDA approves Foundayo for adults with type 2 diabetes (December 11, 2026)",
+     "https://www.prnewswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html"
+    ]
+   ]
+  },
+  {
+   "shown": "December 2, 2026",
+   "date": "2026-12-02",
+   "text": "DEA published its final rule on special registrations for prescribing controlled medicines, including Schedule III testosterone, by telehealth. It takes effect January 1, 2027, and keeps the temporary telehealth authority until the end of August 15, 2027.",
+   "compounds": [
+    "Testosterone"
+   ],
+   "slugs": [
+    "testosterone-trt"
+   ],
+   "sources": [
+    [
+     "Federal Register: DEA final rule, special registrations for telemedicine (December 2, 2026)",
+     "https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations"
+    ]
+   ]
+  },
+  {
+   "shown": "December 2, 2026",
+   "date": "2026-12-02",
+   "text": "FDA approved a higher 25 mg dose of the Ozempic pill (oral semaglutide) for type 2 diabetes. Novo Nordisk says it plans to launch it in the US in January 2027.",
+   "compounds": [
+    "Semaglutide"
+   ],
+   "slugs": [
+    "semaglutide"
+   ],
+   "sources": [
+    [
+     "Novo Nordisk: FDA approves Ozempic pill 25 mg, SEC Form 6-K (December 3, 2026)",
+     "https://www.sec.gov/Archives/edgar/data/353278/000117184326007864/f6k_120226.htm"
+    ]
+   ]
+  },
+  {
+   "shown": "October 30, 2026",
+   "date": "2026-10-30",
+   "text": "HHS published a draft policy saying it does not intend to take action against pharmacies and physicians that compound certain peptides under set conditions while FDA decides through rulemaking. It is a decision not to enforce, not approval, and it can be withdrawn.",
+   "compounds": [
+    "BPC-157",
+    "TB-500",
+    "MOTS-c",
+    "Semax",
+    "KPV",
+    "Epitalon"
+   ],
+   "slugs": [
+    "bpc-157",
+    "tb-500",
+    "mots-c",
+    "semax",
+    "kpv",
+    "epitalon"
+   ],
+   "sources": [
+    [
+     "HHS: enforcement discretion policy for compounding certain peptides (draft)",
+     "https://www.hhs.gov/sites/default/files/hhs-503a-peptide-enforcement-discretion-policy.pdf"
+    ],
+    [
+     "Federal Register: HHS draft peptide compounding policy, October 30, 2026",
+     "https://www.federalregister.gov/documents/2026/10/30/2026-22192/enforcement-discretion-policy-regarding-503a-compounding-using-certain-peptide-bulk-drug-substances"
+    ]
+   ]
+  },
+  {
+   "shown": "August 27, 2026",
+   "date": "2026-08-27",
+   "text": "FDA told compounders not to use dietary-supplement-grade glutathione in injectables, after at least 30 people had reactions such as fever, chills and shock-like illness.",
+   "compounds": [
+    "Glutathione"
+   ],
+   "slugs": [
+    "glutathione"
+   ],
+   "sources": [
+    [
+     "FDA: do not use dietary supplement grade glutathione for injectables, August 2026",
+     "https://www.fda.gov/drugs/human-drug-compounding/fda-reminds-compounders-not-use-dietary-supplement-grade-glutathione-injectables"
+    ]
+   ]
+  },
+  {
+   "shown": "July 23 and 24, 2026",
+   "date": "2026-07-23",
+   "text": "An FDA advisory committee voted on adding peptides to the list of substances pharmacies may compound. It voted on seven and recommended six: narrowly BPC-157 (for ulcerative colitis), TB-500 (for wound healing), KPV (for wound healing and inflammatory conditions) and epitalon (for insomnia), MOTS-c 7 to 5 (for obesity and osteoporosis), and Semax. It voted against DSIP. Before the votes, FDA staff had advised against adding every one of them. The votes are advisory: nothing changes legally until FDA finishes rulemaking.",
+   "compounds": [
+    "BPC-157",
+    "KPV",
+    "TB-500",
+    "MOTS-c",
+    "Semax",
+    "Epitalon",
+    "DSIP"
+   ],
+   "slugs": [
+    "bpc-157",
+    "kpv",
+    "tb-500",
+    "mots-c",
+    "semax",
+    "epitalon",
+    "dsip"
+   ],
+   "sources": [
+    [
+     "FDA: Pharmacy Compounding Advisory Committee, July 23 and 24, 2026",
+     "https://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026"
+    ],
+    [
+     "AJMC: FDA panel backs 6 peptides for compounding",
+     "https://ajmc.com/view/fda-panel-backs-6-peptides-for-compounding"
+    ],
+    [
+     "FDA staff briefing document: BPC-157, July 2026",
+     "https://www.fda.gov/media/193343/download"
+    ],
+    [
+     "FDA staff briefing document: TB-500, July 2026",
+     "https://www.fda.gov/media/193349/download"
+    ],
+    [
+     "FDA staff briefing document: MOTS-c, July 2026",
+     "https://www.fda.gov/media/193347/download"
+    ],
+    [
+     "FDA staff briefing document: Semax, July 2026",
+     "https://www.fda.gov/media/193348/download"
+    ],
+    [
+     "FDA staff briefing document: KPV, July 2026",
+     "https://www.fda.gov/media/193346/download"
+    ],
+    [
+     "FDA staff briefing document: Epitalon, July 2026",
+     "https://www.fda.gov/media/193345/download"
+    ],
+    [
+     "FDA staff briefing document: DSIP, July 2026",
+     "https://www.fda.gov/media/193344/download"
+    ]
+   ]
+  },
+  {
+   "shown": "2026",
+   "date": "2026-06-01",
+   "text": "FDA moved several withdrawn nominations, including Semax, Selank, DSIP and thymosin alpha 1, to a table of withdrawn nominations while keeping its safety notes. Leaving the safety-risk list does not make a substance approved or eligible for compounding.",
+   "compounds": [
+    "Semax",
+    "Selank",
+    "DSIP",
+    "Thymosin alpha 1"
+   ],
+   "slugs": [
+    "semax",
+    "selank",
+    "dsip",
+    "thymosin-alpha-1"
+   ],
+   "sources": [
+    [
+     "FDA: bulk drug substances that may present significant safety risks",
+     "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+    ]
+   ]
+  },
+  {
+   "shown": "April 1, 2026",
+   "date": "2026-04-01",
+   "text": "FDA approved orforglipron as Foundayo for weight management, a GLP-1 taken as a pill.",
+   "compounds": [
+    "Orforglipron"
+   ],
+   "slugs": [
+    "orforglipron"
+   ],
+   "sources": [
+    [
+     "Managed Healthcare Executive: GLP-1 pills",
+     "https://www.managedhealthcareexecutive.com/view/glp-1-pills-for-weight-loss-the-race-is-on"
+    ]
+   ]
+  },
+  {
+   "shown": "December 2024",
+   "date": "2024-12-04",
+   "text": "An FDA advisory committee voted against adding thymosin alpha 1 to the list of substances pharmacies may compound. FDA staff had advised against it first: it is not well characterized chemically, its safety and immune-reaction risk are unclear, and there is no evidence it works for the conditions reviewed.",
+   "compounds": [
+    "Thymosin alpha 1"
+   ],
+   "slugs": [
+    "thymosin-alpha-1"
+   ],
+   "sources": [
+    [
+     "FDA: thymosin alpha 1 presentation, December 2024",
+     "https://www.fda.gov/media/183892/download"
+    ],
+    [
+     "FDA: advisory committee minutes, December 2024",
+     "https://www.fda.gov/media/185642/download"
+    ]
+   ]
+  },
+  {
+   "shown": "October 2024",
+   "date": "2024-10-01",
+   "text": "FDA warned that some pharmacies were making IV NAD+ from food-grade ingredients that are not suitable for sterile products, and reported reactions consistent with bacterial toxins.",
+   "compounds": [
+    "NAD+"
+   ],
+   "slugs": [
+    "nad"
+   ],
+   "sources": [
+    [
+     "FDA: use ingredients suitable for sterile compounding (NAD+), October 2024",
+     "https://www.fda.gov/drugs/human-drug-compounding/fda-reminds-compounders-use-ingredients-suitable-sterile-compounding"
+    ]
+   ]
+  },
+  {
+   "shown": "June 28, 2023",
+   "date": "2023-06-28",
+   "text": "FDA withdrew approval of Oxandrin (oxandrolone) and its generics, and later found it had been withdrawn for reasons of safety or effectiveness.",
+   "compounds": [
+    "Oxandrolone"
+   ],
+   "slugs": [
+    "oxandrolone-anavar"
+   ],
+   "sources": [
+    [
+     "Federal Register: withdrawal of approval of Oxandrin",
+     "https://www.govinfo.gov/content/pkg/FR-2023-06-28/html/2023-13733.htm"
+    ]
+   ]
+  },
+  {
+   "shown": "2023",
+   "date": "2023-09-01",
+   "text": "FDA listed several peptides, including BPC-157, CJC-1295, ipamorelin and injectable GHK-Cu, among bulk substances that may present significant safety risks in compounding.",
+   "compounds": [
+    "BPC-157",
+    "CJC-1295 and ipamorelin",
+    "GHK-Cu"
+   ],
+   "slugs": [
+    "bpc-157",
+    "cjc-1295-ipamorelin",
+    "ghk-cu"
+   ],
+   "sources": [
+    [
+     "FDA: bulk drug substances that may present significant safety risks",
+     "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+    ]
+   ]
+  }
+ ],
+ "countries": [
+  {
+   "place": "United Kingdom",
+   "regulator": "MHRA",
+   "url": "/legal-status/united-kingdom/",
+   "summary": [
+    "Wegovy, Mounjaro, Ozempic and Rybelsus are licensed. All GLP-1 medicines are prescription-only, and MHRA says mixed powder-in-vial versions are not authorized.",
+    "We found no MHRA guidance naming BPC-157 or TB-500. MHRA does seize unlicensed peptide products.",
+    "Anabolic steroids are Class C drugs. GOV.UK says possession for personal use is not an offense, but supply is, and the import exception covers only drugs you carry in person."
+   ],
+   "gaps": [
+    "An MHRA statement on pharmacy-made (compounded or \"specials\") semaglutide or tirzepatide.",
+    "A Home Office or Border Force page that explains steroids sent by post or courier in plain words.",
+    "An official page that states testosterone medicines are prescription-only."
+   ],
+   "read": "2026-11-23"
+  },
+  {
+   "place": "Canada",
+   "regulator": "Health Canada",
+   "url": "/legal-status/canada/",
+   "summary": [
+    "Ozempic, Wegovy, Rybelsus, Mounjaro and Zepbound are authorized prescription drugs. In 2026 Canada also approved generic semaglutide.",
+    "Health Canada says peptides are generally regulated as prescription drugs, unauthorized ones are illegal, and a \"research use\" label does not make them legal to import or sell.",
+    "Anabolic steroids are in Schedule IV of the Controlled Drugs and Substances Act. Trafficking and import without authorization are offenses."
+   ],
+   "gaps": [
+    "A Health Canada statement on compounded semaglutide or tirzepatide as a category (we found one recall only).",
+    "The Prescription Drug List entries themselves (we used the Drug Product Database instead)."
+   ],
+   "read": "2026-11-23"
+  },
+  {
+   "place": "Australia",
+   "regulator": "TGA",
+   "url": "/legal-status/australia/",
+   "summary": [
+    "Ozempic, Wegovy, Rybelsus and Mounjaro are on the ARTG. Semaglutide and tirzepatide are Schedule 4 (prescription only), and pharmacists may not compound GLP-1 medicines.",
+    "BPC-157 and TB-500 are Schedule 4, and possession without authority (such as a prescription) is illegal. Unapproved peptides are not released under the Personal Importation Scheme.",
+    "Anabolic steroids are Schedule 4. Importing them needs an Office of Drug Control permit for each shipment. State and territory laws also apply."
+   ],
+   "gaps": [
+    "The current status of each ARTG entry (the search shows the entries, not whether each one is current).",
+    "Each state and territory’s own possession law."
+   ],
+   "read": "2026-11-23"
+  },
+  {
+   "place": "European Union",
+   "regulator": "EMA",
+   "url": "/legal-status/european-union/",
+   "summary": [
+    "Ozempic, Rybelsus, Wegovy and Mounjaro are authorized across the EU and need a prescription. Spain and France say these medicines cannot be sold online.",
+    "France’s ANSM warns against peptides sold online, including BPC-157 and TB-500. We found no guidance by name from EMA, Germany or Spain.",
+    "There is no single EU steroid law in what we found: rules are national. Germany bans possessing a \"not small amount\" of doping substances for sport. Spain punishes supplying them to athletes."
+   ],
+   "gaps": [
+    "An EU-wide law on anabolic steroids (we found none).",
+    "France’s Code du sport rules on possession (the official site could not be read when we checked).",
+    "Spain’s Ley Orgánica 11/2021 on doping in sport.",
+    "Any EMA or national statement on compounded semaglutide or tirzepatide."
+   ],
+   "read": "2026-11-23"
+  },
+  {
+   "place": "United Arab Emirates",
+   "regulator": "EDE and MOHAP",
+   "url": "/legal-status/united-arab-emirates/",
+   "summary": [
+    "Semaglutide is prescription-only under UAE law. Oral Wegovy was approved in 2026, and health authorities have warned about fake Ozempic and Mounjaro pens.",
+    "We found no official guidance naming BPC-157 or TB-500. Abu Dhabi warned against unauthorized retatrutide sold online.",
+    "Controlled medicines need an Emirates Drug Establishment permit to bring in. We could not confirm from an official page how anabolic steroids are classed."
+   ],
+   "gaps": [
+    "Brand-by-brand registration of Ozempic, Wegovy injection, Rybelsus and Mounjaro (the MOHAP site could not be reached).",
+    "Whether testosterone, nandrolone or trenbolone are in the schedules of Federal Law by Decree No. 30 of 2021 (the legislation site could not be read).",
+    "Any official statement on compounded semaglutide or tirzepatide."
+   ],
+   "read": "2026-11-23"
+  },
+  {
+   "place": "Mexico",
+   "regulator": "COFEPRIS",
+   "url": "/legal-status/mexico/",
+   "summary": [
+    "Ozempic, Rybelsus, Wegovy and Mounjaro have a COFEPRIS registration and need a prescription. COFEPRIS has warned about fake Ozempic and illegal tirzepatide sold online.",
+    "We found no COFEPRIS guidance naming BPC-157 or TB-500. A 2026 bill would ban public sale of unregistered research peptides; it is not law.",
+    "COFEPRIS says anabolic steroids must be prescribed by a health professional. We found no anabolic steroid in the psychotropic lists of the General Health Law."
+   ],
+   "gaps": [
+    "A COFEPRIS statement on compounded (magistral) semaglutide or tirzepatide.",
+    "The prescription fraction of testosterone and nandrolone products.",
+    "Limits on medicines travelers may carry in their luggage."
+   ],
+   "read": "2026-11-23"
+  }
+ ],
+ "changelog": [
+  {
+   "date": "2026-12-13",
+   "text": "First published."
+  },
+  {
+   "date": "2026-12-13",
+   "text": "Correction. The July 2026 advisory committee voted on seven substances, not five: it recommended six, KPV and epitalon among them, and voted against one. Expansion. Added the year in five themes, evidence by goal, one compound with many claims, the four issue dates, 2026 against 2025 and what to watch in 2027, all from the December 13 data."
+  },
+  {
+   "date": "2026-12-14",
+   "text": "Correction. What to watch now counts only ongoing phase 3 studies with a 2027 primary completion date (17, not 18): one registered CagriSema study with a 2027 date, NCT07357766, was withdrawn before enrollment and is now said apart. The BPC-157 finding now says that 3 of the 4 matching ClinicalTrials.gov records name BPC-157 as a study drug, and 1 matched the search without naming it in the study arms. Also added: findings DL-2026-009 to DL-2026-011 (posted results of completed studies, phase 3 status and phase 3 sponsors), the wrong-dose reports by drug and term, and six regulators side by side."
+  }
+ ],
+ "revised": "2026-12-14",
+ "by_goal": [
+  {
+   "goal": "Longevity and energy",
+   "claims": 14,
+   "weak": 14
+  },
+  {
+   "goal": "Muscle and strength",
+   "claims": 32,
+   "weak": 31
+  },
+  {
+   "goal": "Skin and hair",
+   "claims": 8,
+   "weak": 7
+  },
+  {
+   "goal": "Mood and focus",
+   "claims": 12,
+   "weak": 10
+  },
+  {
+   "goal": "Recovery and healing",
+   "claims": 10,
+   "weak": 7
+  },
+  {
+   "goal": "Libido and sexual function",
+   "claims": 12,
+   "weak": 8
+  },
+  {
+   "goal": "Sleep",
+   "claims": 5,
+   "weak": 3
+  },
+  {
+   "goal": "Weight and fat loss",
+   "claims": 34,
+   "weak": 20
+  }
+ ],
+ "by_goal_other": {
+  "goal": "Other claims",
+  "claims": 83,
+  "weak": 38
+ },
+ "multi_claims": [
+  {
+   "slug": "somatropin-hgh",
+   "compound": "Somatropin",
+   "claims": [
+    [
+     "Growth hormone deficiency",
+     "strong"
+    ],
+    [
+     "Muscle in HIV wasting",
+     "moderate"
+    ],
+    [
+     "Muscle growth in healthy adults",
+     "limited"
+    ],
+    [
+     "Fat loss",
+     "limited"
+    ],
+    [
+     "Anti-aging",
+     "none"
+    ]
+   ]
+  },
+  {
+   "slug": "bpc-157",
+   "compound": "BPC-157",
+   "claims": [
+    [
+     "Joint pain relief",
+     "limited"
+    ],
+    [
+     "Tendon and ligament healing",
+     "preclinical"
+    ],
+    [
+     "Gut healing (ulcers, bowel inflammation)",
+     "preclinical"
+    ]
+   ]
+  }
+ ],
+ "letters_by_date": [
+  [
+   "2025-09-09",
+   59
+  ],
+  [
+   "2026-02-20",
+   30
+  ],
+  [
+   "2026-06-08",
+   25
+  ],
+  [
+   "2026-11-24",
+   29
+  ]
+ ],
+ "goal_top2": [
+  "Longevity and energy",
+  "Muscle and strength"
+ ],
+ "letters_year_matched_to": "2026-11-24",
+ "version": 2,
+ "p3_by_status": [
+  [
+   "Completed",
+   31
+  ],
+  [
+   "Active, no longer recruiting",
+   29
+  ],
+  [
+   "Recruiting",
+   25
+  ],
+  [
+   "Withdrawn",
+   1
+  ],
+  [
+   "Not yet recruiting",
+   1
+  ]
+ ],
+ "p3_by_sponsor": [
+  [
+   "Eli Lilly and Company",
+   41
+  ],
+  [
+   "Novo Nordisk A/S",
+   34
+  ],
+  [
+   "Boehringer Ingelheim",
+   12
+  ]
+ ],
+ "trials_by_status": [
+  [
+   "Completed",
+   115
+  ],
+  [
+   "Recruiting",
+   39
+  ],
+  [
+   "Active, no longer recruiting",
+   34
+  ],
+  [
+   "Not yet recruiting",
+   7
+  ],
+  [
+   "Withdrawn",
+   2
+  ],
+  [
+   "Available (expanded access)",
+   1
+  ],
+  [
+   "Status not verified",
+   1
+  ]
+ ],
+ "faers_dose_by_drug": [
+  {
+   "drug": "Tirzepatide",
+   "brands": "Mounjaro, Zepbound",
+   "reports": 181458,
+   "dose": 49939,
+   "terms": [
+    [
+     "Accidental overdose",
+     2091
+    ],
+    [
+     "Overdose",
+     902
+    ],
+    [
+     "Incorrect dose administered",
+     32162
+    ],
+    [
+     "Extra dose administered",
+     10289
+    ],
+    [
+     "Incorrect dose administered by device",
+     43
+    ],
+    [
+     "Accidental underdose",
+     4610
+    ],
+    [
+     "Underdose",
+     566
+    ]
+   ]
+  },
+  {
+   "drug": "Dulaglutide",
+   "brands": "Trulicity",
+   "reports": 89704,
+   "dose": 15049,
+   "terms": [
+    [
+     "Accidental overdose",
+     1899
+    ],
+    [
+     "Overdose",
+     981
+    ],
+    [
+     "Incorrect dose administered",
+     5665
+    ],
+    [
+     "Extra dose administered",
+     3204
+    ],
+    [
+     "Incorrect dose administered by device",
+     61
+    ],
+    [
+     "Accidental underdose",
+     2373
+    ],
+    [
+     "Underdose",
+     1082
+    ]
+   ]
+  },
+  {
+   "drug": "Semaglutide",
+   "brands": "Ozempic, Wegovy, Rybelsus",
+   "reports": 111490,
+   "dose": 2682,
+   "terms": [
+    [
+     "Accidental overdose",
+     182
+    ],
+    [
+     "Overdose",
+     283
+    ],
+    [
+     "Incorrect dose administered",
+     1232
+    ],
+    [
+     "Extra dose administered",
+     312
+    ],
+    [
+     "Incorrect dose administered by device",
+     599
+    ],
+    [
+     "Accidental underdose",
+     48
+    ],
+    [
+     "Underdose",
+     81
+    ]
+   ]
+  },
+  {
+   "drug": "Liraglutide",
+   "brands": "Victoza, Saxenda",
+   "reports": 54152,
+   "dose": 1057,
+   "terms": [
+    [
+     "Accidental overdose",
+     69
+    ],
+    [
+     "Overdose",
+     125
+    ],
+    [
+     "Incorrect dose administered",
+     454
+    ],
+    [
+     "Extra dose administered",
+     91
+    ],
+    [
+     "Incorrect dose administered by device",
+     129
+    ],
+    [
+     "Accidental underdose",
+     69
+    ],
+    [
+     "Underdose",
+     135
+    ]
+   ]
+  }
+ ],
+ "key": "5f4bb1bcbcf2",
+ "url": "https://usedrawline.com/data/state-of-peptides-glp-1s-2026/",
+ "findings": [
+  {
+   "id": "DL-2026-001",
+   "key": "letters_year",
+   "figure": "106",
+   "statement": "FDA issued 106 warning letters naming GLP-1s or peptides in 2026, against 72 in 2025 and 15 in the years before. That is more than in every earlier year of our tracker together (87).",
+   "limitation": "Letters found by 12 search terms, issued November 10, 2021 to November 24, 2026, not every letter FDA sent. FDA posts a letter about two weeks after it is issued. A letter is FDA's allegation on its date.",
+   "source_name": "FDA warning letters tracker",
+   "source": "/data/fda-warning-letters-peptides-glp-1/",
+   "dataset": "/data/snapshots/warning-letters-2026-12-13.csv",
+   "url": "https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#DL-2026-001",
+   "snapshot": "2026-12-13",
+   "publisher": "Drawline Research",
+   "license": "CC BY 4.0",
+   "medical_review": false,
+   "method": "https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#method",
+   "citation": "Drawline Research. The State of Peptides and GLP-1s 2026, finding DL-2026-001: \"FDA issued 106 warning letters naming GLP-1s or peptides in 2026, against 72 in 2025 and 15 in the years before. That is more than in every earlier year of our tracker together (87).\" Data of December 13, 2026. https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#DL-2026-001"
+  },
+  {
+   "id": "DL-2026-002",
+   "key": "letters_telehealth",
+   "figure": "72%",
+   "statement": "139 of the 193 letters (72%) are telehealth letters. 14 name a research peptide.",
+   "limitation": "The category is ours, set from the words of FDA's own subject line. The download keeps that subject line beside it.",
+   "source_name": "FDA warning letters tracker",
+   "source": "/data/fda-warning-letters-peptides-glp-1/",
+   "dataset": "/data/snapshots/warning-letters-2026-12-13.csv",
+   "url": "https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#DL-2026-002",
+   "snapshot": "2026-12-13",
+   "publisher": "Drawline Research",
+   "license": "CC BY 4.0",
+   "medical_review": false,
+   "method": "https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#method",
+   "citation": "Drawline Research. The State of Peptides and GLP-1s 2026, finding DL-2026-002: \"139 of the 193 letters (72%) are telehealth letters. 14 name a research peptide.\" Data of December 13, 2026. https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#DL-2026-002"
+  },
+  {
+   "id": "DL-2026-003",
+   "key": "trials_top3",
+   "figure": "95%",
+   "statement": "Eli Lilly, Novo Nordisk and Boehringer Ingelheim sponsor 189 of the 199 registered studies we track, and all 87 phase 3 studies.",
+   "limitation": "6 compound names on ClinicalTrials.gov, not every obesity or peptide study. A registered study is not evidence of benefit or safety.",
+   "source_name": "Clinical trials tracker",
+   "source": "/data/glp-1-peptide-clinical-trials/",
+   "dataset": "/data/snapshots/trials-2026-12-13.csv",
+   "url": "https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#DL-2026-003",
+   "snapshot": "2026-12-13",
+   "publisher": "Drawline Research",
+   "license": "CC BY 4.0",
+   "medical_review": false,
+   "method": "https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#method",
+   "citation": "Drawline Research. The State of Peptides and GLP-1s 2026, finding DL-2026-003: \"Eli Lilly, Novo Nordisk and Boehringer Ingelheim sponsor 189 of the 199 registered studies we track, and all 87 phase 3 studies.\" Data of December 13, 2026. https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#DL-2026-003"
+  },
+  {
+   "id": "DL-2026-004",
+   "key": "bpc_studies",
+   "figure": "4",
+   "statement": "Our BPC-157 search matched 4 ClinicalTrials.gov records: 3 name it as a study drug, and 1 matches without naming it in the study arms. No record had posted registry results at the snapshot date.",
+   "limitation": "A study can run without being registered there, and posting results on the registry is not the same as publishing a paper.",
+   "source_name": "BPC-157 on the trials tracker",
+   "source": "/data/glp-1-peptide-clinical-trials/#t-bpc-157",
+   "dataset": "/data/snapshots/trials-2026-12-13.csv",
+   "url": "https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#DL-2026-004",
+   "snapshot": "2026-12-13",
+   "publisher": "Drawline Research",
+   "license": "CC BY 4.0",
+   "medical_review": false,
+   "method": "https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#method",
+   "citation": "Drawline Research. The State of Peptides and GLP-1s 2026, finding DL-2026-004: \"Our BPC-157 search matched 4 ClinicalTrials.gov records: 3 name it as a study drug, and 1 matches without naming it in the study arms. No record had posted registry results at the snapshot date.\" Data of December 13, 2026. https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#DL-2026-004"
+  },
+  {
+   "id": "DL-2026-005",
+   "key": "index_weak",
+   "figure": "66%",
+   "statement": "138 of the 210 claimed uses we graded (66%) rest on limited human evidence or less. 34 have no good evidence.",
+   "limitation": "The uses are the ones commonly promoted for 89 substances, chosen by Drawline Research: not a census. Each is graded on a published scale. No medical reviewer has checked the grades.",
+   "source_name": "How the evidence levels are defined",
+   "source": "/learn/peptide-evidence-grades/",
+   "dataset": "/data/state-of-peptides-glp-1s-2026-evidence-index.csv",
+   "url": "https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#DL-2026-005",
+   "snapshot": "2026-12-13",
+   "publisher": "Drawline Research",
+   "license": "CC BY 4.0",
+   "medical_review": false,
+   "method": "https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#method",
+   "citation": "Drawline Research. The State of Peptides and GLP-1s 2026, finding DL-2026-005: \"138 of the 210 claimed uses we graded (66%) rest on limited human evidence or less. 34 have no good evidence.\" Data of December 13, 2026. https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#DL-2026-005"
+  },
+  {
+   "id": "DL-2026-006",
+   "key": "voted",
+   "figure": "7",
+   "statement": "An FDA advisory committee voted on 7 peptides in 2026 (BPC-157, KPV, TB-500, MOTS-c, Semax, Epitalon and DSIP). Not one of them is FDA-approved. Our tracker holds 8 dated US regulatory changes for the year.",
+   "limitation": "A committee vote is advice to FDA, not a decision. The timeline is kept by hand, so a change we did not see is not in it.",
+   "source_name": "US regulatory tracker",
+   "source": "/learn/peptide-regulation-2026/",
+   "dataset": "/data/state-of-peptides-glp-1s-2026-regulatory-timeline.csv",
+   "url": "https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#DL-2026-006",
+   "snapshot": "2026-12-13",
+   "publisher": "Drawline Research",
+   "license": "CC BY 4.0",
+   "medical_review": false,
+   "method": "https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#method",
+   "citation": "Drawline Research. The State of Peptides and GLP-1s 2026, finding DL-2026-006: \"An FDA advisory committee voted on 7 peptides in 2026 (BPC-157, KPV, TB-500, MOTS-c, Semax, Epitalon and DSIP). Not one of them is FDA-approved. Our tracker holds 8 dated US regulatory changes for the year.\" Data of December 13, 2026. https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#DL-2026-006"
+  },
+  {
+   "id": "DL-2026-007",
+   "key": "goal_top2_weak",
+   "figure": "98%",
+   "statement": "In the two goals with the weakest evidence, longevity and energy and muscle and strength, 45 of the 46 claimed uses we graded rest on limited human evidence or less.",
+   "limitation": "Drawline Research chose and graded the claims, so this describes our index only. A small group can change sharply with one new grade. No medical reviewer has checked the grades.",
+   "source_name": "Evidence by goal",
+   "source": "/data/state-of-peptides-glp-1s-2026/#by-goal",
+   "dataset": "/data/state-of-peptides-glp-1s-2026-evidence-index.csv",
+   "url": "https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#DL-2026-007",
+   "snapshot": "2026-12-13",
+   "publisher": "Drawline Research",
+   "license": "CC BY 4.0",
+   "medical_review": false,
+   "method": "https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#method",
+   "citation": "Drawline Research. The State of Peptides and GLP-1s 2026, finding DL-2026-007: \"In the two goals with the weakest evidence, longevity and energy and muscle and strength, 45 of the 46 claimed uses we graded rest on limited human evidence or less.\" Data of December 13, 2026. https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#DL-2026-007"
+  },
+  {
+   "id": "DL-2026-008",
+   "key": "letters_top4",
+   "figure": "74%",
+   "statement": "Four issue dates hold 143 of the 193 warning letters (74%): September 9, 2025, February 20, 2026, June 8, 2026 and November 24, 2026.",
+   "limitation": "An issue date does not say why FDA acted. A letter is FDA's allegation on its date, not a final finding.",
+   "source_name": "The four dates",
+   "source": "/data/state-of-peptides-glp-1s-2026/#waves",
+   "dataset": "/data/snapshots/warning-letters-2026-12-13.csv",
+   "url": "https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#DL-2026-008",
+   "snapshot": "2026-12-13",
+   "publisher": "Drawline Research",
+   "license": "CC BY 4.0",
+   "medical_review": false,
+   "method": "https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#method",
+   "citation": "Drawline Research. The State of Peptides and GLP-1s 2026, finding DL-2026-008: \"Four issue dates hold 143 of the 193 warning letters (74%): September 9, 2025, February 20, 2026, June 8, 2026 and November 24, 2026.\" Data of December 13, 2026. https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#DL-2026-008"
+  },
+  {
+   "id": "DL-2026-009",
+   "key": "trials_completed_results",
+   "figure": "32%",
+   "statement": "Of the 115 completed studies we track, 37 (32%) had posted results on ClinicalTrials.gov at the snapshot date.",
+   "limitation": "Results may be published elsewhere, and reporting rules and deadlines differ between studies. A missing registry result does not show that a sponsor broke a rule.",
+   "source_name": "Clinical trials tracker",
+   "source": "/data/glp-1-peptide-clinical-trials/",
+   "dataset": "/data/snapshots/trials-2026-12-13.csv",
+   "url": "https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#DL-2026-009",
+   "snapshot": "2026-12-13",
+   "publisher": "Drawline Research",
+   "license": "CC BY 4.0",
+   "medical_review": false,
+   "method": "https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#method",
+   "citation": "Drawline Research. The State of Peptides and GLP-1s 2026, finding DL-2026-009: \"Of the 115 completed studies we track, 37 (32%) had posted results on ClinicalTrials.gov at the snapshot date.\" Data of December 13, 2026. https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#DL-2026-009"
+  },
+  {
+   "id": "DL-2026-010",
+   "key": "trials_p3_ongoing",
+   "figure": "54",
+   "statement": "54 of the 87 phase 3 studies we track were recruiting or active at the snapshot date; 31 were completed.",
+   "limitation": "Each status is what the sponsor last entered on the registry. Only 6 compound names were searched, so this is not every obesity or peptide study.",
+   "source_name": "Clinical trials tracker",
+   "source": "/data/glp-1-peptide-clinical-trials/",
+   "dataset": "/data/snapshots/trials-2026-12-13.csv",
+   "url": "https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#DL-2026-010",
+   "snapshot": "2026-12-13",
+   "publisher": "Drawline Research",
+   "license": "CC BY 4.0",
+   "medical_review": false,
+   "method": "https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#method",
+   "citation": "Drawline Research. The State of Peptides and GLP-1s 2026, finding DL-2026-010: \"54 of the 87 phase 3 studies we track were recruiting or active at the snapshot date; 31 were completed.\" Data of December 13, 2026. https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#DL-2026-010"
+  },
+  {
+   "id": "DL-2026-011",
+   "key": "trials_p3_top2",
+   "figure": "86%",
+   "statement": "Eli Lilly and Novo Nordisk lead 75 of the 87 phase 3 studies we track (86%).",
+   "limitation": "Only 6 compound names were searched on ClinicalTrials.gov, so this describes those studies, not the whole field. A lead sponsor is the one named on the registry.",
+   "source_name": "Clinical trials tracker",
+   "source": "/data/glp-1-peptide-clinical-trials/",
+   "dataset": "/data/snapshots/trials-2026-12-13.csv",
+   "url": "https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#DL-2026-011",
+   "snapshot": "2026-12-13",
+   "publisher": "Drawline Research",
+   "license": "CC BY 4.0",
+   "medical_review": false,
+   "method": "https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#method",
+   "citation": "Drawline Research. The State of Peptides and GLP-1s 2026, finding DL-2026-011: \"Eli Lilly and Novo Nordisk lead 75 of the 87 phase 3 studies we track (86%).\" Data of December 13, 2026. https://usedrawline.com/data/state-of-peptides-glp-1s-2026/#DL-2026-011"
+  }
+ ],
+ "watch": [
+  {
+   "title": "Phase 3 results for the next obesity medicines",
+   "known": "17 ongoing phase 3 studies we track list a primary completion date in 2027. One more registered study with a 2027 date was withdrawn before enrollment. Completion dates may change, and a completed study does not guarantee published results.",
+   "unknown": "Which studies finish on time, and which publish. Sponsors move these dates.",
+   "next": "Each study's primary completion date on the registry.",
+   "tracker": "/data/glp-1-peptide-clinical-trials/",
+   "source": null
+  },
+  {
+   "title": "FDA's decision on the peptides its committee voted on",
+   "known": "An FDA advisory committee voted on adding peptides to the list of substances pharmacies may compound.",
+   "unknown": "Whether FDA proposes a rule for any of them, and when. A vote is advice.",
+   "next": "A proposed rule in the Federal Register.",
+   "tracker": "/learn/peptide-regulation-2026/",
+   "source": [
+    "FDA: Pharmacy Compounding Advisory Committee, July 23 and 24, 2026",
+    "https://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026"
+   ]
+  },
+  {
+   "title": "The HHS draft policy on compounded peptides",
+   "known": "HHS published a draft policy saying it does not intend to take action against pharmacies and physicians that compound certain peptides under set conditions while FDA decides through rulemaking.",
+   "unknown": "Whether it is made final, changed or withdrawn.",
+   "next": "A final policy, or a notice withdrawing it.",
+   "tracker": "/learn/peptide-regulation-2026/",
+   "source": [
+    "HHS: enforcement discretion policy for compounding certain peptides (draft)",
+    "https://www.hhs.gov/sites/default/files/hhs-503a-peptide-enforcement-discretion-policy.pdf"
+   ]
+  },
+  {
+   "title": "Telehealth prescribing rules",
+   "known": "DEA published its final rule on special registrations for prescribing controlled medicines, including Schedule III testosterone, by telehealth. It takes effect January 1, 2027, and keeps the temporary telehealth authority until the end of August 15, 2027.",
+   "unknown": "What follows when the temporary authority ends.",
+   "next": "The dates in the rule itself.",
+   "tracker": "/learn/peptide-regulation-2026/",
+   "source": [
+    "Federal Register: DEA final rule, special registrations for telemedicine (December 2, 2026)",
+    "https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations"
+   ]
+  },
+  {
+   "title": "Oral GLP-1 medicines",
+   "known": "FDA approved a higher 25 mg dose of the Ozempic pill (oral semaglutide) for type 2 diabetes. Novo Nordisk says it plans to launch it in the US in January 2027.",
+   "unknown": "What prescriptions and access look like after launch. We hold no prescription data.",
+   "next": "The maker's launch, then FDA label changes.",
+   "tracker": "/learn/fda-pipeline-2027/",
+   "source": [
+    "Novo Nordisk: FDA approves Ozempic pill 25 mg, SEC Form 6-K (December 3, 2026)",
+    "https://www.sec.gov/Archives/edgar/data/353278/000117184326007864/f6k_120226.htm"
+   ]
+  },
+  {
+   "title": "Telehealth enforcement",
+   "known": "139 of the 193 letters we track are telehealth letters.",
+   "unknown": "Whether the waves continue, and which sellers correct what FDA named.",
+   "next": "FDA's warning letter list, read every week.",
+   "tracker": "/data/fda-warning-letters-peptides-glp-1/",
+   "source": null
+  },
+  {
+   "title": "Results for BPC-157",
+   "known": "Our BPC-157 search matched 4 ClinicalTrials.gov records: 3 name it as a study drug, and 1 matches without naming it in the study arms. No record had posted registry results at the snapshot date.",
+   "unknown": "Whether any registered study posts results.",
+   "next": "A results entry on the registry.",
+   "tracker": "/data/glp-1-peptide-clinical-trials/#t-bpc-157",
+   "source": null
+  }
+ ],
+ "medical_review": false
+}

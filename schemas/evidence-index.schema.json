@@ -1,0 +1,43 @@
+{
+ "$schema": "https://specs.frictionlessdata.io/schemas/table-schema.json",
+ "title": "evidence-index.csv",
+ "description": "210 claimed uses across 89 substances, each with its evidence level on a five-level scale and its source. Graded by Drawline Research; no medical reviewer has checked it.",
+ "fields": [
+  {
+   "name": "frozen",
+   "type": "string"
+  },
+  {
+   "name": "compound",
+   "type": "string"
+  },
+  {
+   "name": "topic",
+   "type": "string"
+  },
+  {
+   "name": "claimed_use",
+   "type": "string"
+  },
+  {
+   "name": "evidence_level",
+   "type": "string"
+  },
+  {
+   "name": "regulator_approved_use",
+   "type": "string"
+  },
+  {
+   "name": "source",
+   "type": "string"
+  },
+  {
+   "name": "source_url",
+   "type": "string"
+  },
+  {
+   "name": "source_read",
+   "type": "string"
+  }
+ ]
+}

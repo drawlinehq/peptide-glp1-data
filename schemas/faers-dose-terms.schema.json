@@ -1,0 +1,43 @@
+{
+ "$schema": "https://specs.frictionlessdata.io/schemas/table-schema.json",
+ "title": "faers-dose-terms.csv",
+ "description": "For each GLP-1, the reports naming it with each wrong-dose term, with the openFDA query that returns every count. Counts of reports only: not a rate and not proof of cause.",
+ "fields": [
+  {
+   "name": "frozen",
+   "type": "string"
+  },
+  {
+   "name": "snapshot_date",
+   "type": "string"
+  },
+  {
+   "name": "drug",
+   "type": "string"
+  },
+  {
+   "name": "brands",
+   "type": "string"
+  },
+  {
+   "name": "reports_naming_drug",
+   "type": "string"
+  },
+  {
+   "name": "meddra_preferred_term",
+   "type": "string"
+  },
+  {
+   "name": "reports_with_term",
+   "type": "string"
+  },
+  {
+   "name": "counting",
+   "type": "string"
+  },
+  {
+   "name": "openfda_query",
+   "type": "string"
+  }
+ ]
+}

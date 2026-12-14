@@ -1,0 +1,63 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "A finding of The State of Peptides and GLP-1s",
+ "type": "object",
+ "required": [
+  "id",
+  "statement",
+  "limitation",
+  "url",
+  "snapshot",
+  "dataset",
+  "method",
+  "citation",
+  "medical_review"
+ ],
+ "properties": {
+  "id": {
+   "type": "string"
+  },
+  "key": {
+   "type": "string"
+  },
+  "figure": {
+   "type": "string"
+  },
+  "statement": {
+   "type": "string"
+  },
+  "limitation": {
+   "type": "string"
+  },
+  "source_name": {
+   "type": "string"
+  },
+  "source": {
+   "type": "string"
+  },
+  "dataset": {
+   "type": "string"
+  },
+  "url": {
+   "type": "string"
+  },
+  "snapshot": {
+   "type": "string"
+  },
+  "publisher": {
+   "type": "string"
+  },
+  "license": {
+   "type": "string"
+  },
+  "medical_review": {
+   "type": "boolean"
+  },
+  "method": {
+   "type": "string"
+  },
+  "citation": {
+   "type": "string"
+  }
+ }
+}

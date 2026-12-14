@@ -1,0 +1,48 @@
+{
+ "edition": 2026,
+ "version": 2,
+ "revised": "2026-12-14",
+ "key": "5f4bb1bcbcf2",
+ "title": "The State of Peptides and GLP-1s 2026",
+ "frozen": "2026-12-13",
+ "website": "https://usedrawline.com/data/state-of-peptides-glp-1s-2026/",
+ "website_json": "https://usedrawline.com/data/state-of-peptides-glp-1s-2026.json",
+ "pdf": "https://usedrawline.com/reports/state-of-peptides-glp-1s-2026.pdf",
+ "pdf_access": "signed-in readers on usedrawline.com",
+ "mcp": "https://usedrawline.com/api/mcp",
+ "editions": [
+  {
+   "edition": 2026,
+   "version": 2,
+   "revised": "2026-12-14",
+   "key": "5f4bb1bcbcf2"
+  }
+ ],
+ "files": {
+  "CHANGELOG.md": "3f0fc998592154ac1819f716408e359a1f78e33aca2a2287d69d33d6b0a1d8be",
+  "CITATION.cff": "75456a2722be430458fb79fd1f64cf268662bcf9bf5b2b2b63ce960bb76d7d73",
+  "CONTRIBUTING.md": "38145dcc736186ab7536fffcccd47b583db40e994338d716382503cc9abcd698",
+  "LICENSE": "48cc415940e2d8b0ae37a73f55d5948ae542531d63469a5aa57d26dddced1e50",
+  "README.md": "4523c5812f5190846906dacf500e699c27f1cf946dd3c084174aa2810332347a",
+  "data/2026/clinical-trials.csv": "efda3a55007a251ffbed805080441327a8fb9e4429d3bc3717ed9206549e2818",
+  "data/2026/countries.csv": "aea0702cead7a772e107dacc6c23b9e956a66656ac733ba061143ed3cb6569db",
+  "data/2026/evidence-index.csv": "254f230c18cc6203ea7c231709dee62483e34984255d00955b34e1169e221f1f",
+  "data/2026/faers-dose-terms.csv": "7cf4a705a7169b48f86e4148472cc871cf28537c691d129c693dc50e61b9f915",
+  "data/2026/faers-reports.csv": "8aa1d82e0811318742dbe76e12b5465496b50d2f41f080644352449098903a33",
+  "data/2026/fda-warning-letters.csv": "34ab72ef3d38dbb3bc4b533d8d4cb60aec8078f4a2fb800faff22e7da3af5e03",
+  "data/2026/findings.json": "9476245dc369bee139d36aef6e5fe815cfb1cf013850f3b13d7e639f3b724a1f",
+  "data/2026/regulatory-timeline.csv": "299b01bdaf7c47ed4e3c52f4f461d45d16efed59d8fd80402d22d391d7521a56",
+  "data/2026/report.json": "acf2c59c4428d1ed32962f1a8fae9c3128bf57d85094ee96ddbd88a4d7736b94",
+  "examples/recount.py": "d9ff824a3532411e527012fbe0cbd17727f3b342672fa44fb437af8e7b11f23c",
+  "methodology/README.md": "b9cd42143a54801d0857f2c9fc44a583538d9fa0abf479f56e76a19f51cb2a9f",
+  "methodology/sources.md": "17908679f801e7817e0f6f8d262cbcb0574d9625f8f26078c15247c79aeb91b3",
+  "schemas/clinical-trials.schema.json": "84e2aa56e65fc5a6677164182bf03c1939f9f54c2a297a0b766b7c8d863b671d",
+  "schemas/countries.schema.json": "7a57c4b40da8e1b18f8286a977debbb3378131804902d552783944be0b891a6a",
+  "schemas/evidence-index.schema.json": "c37eaa9cc02c57dca1c43e51effd4055650d1d722292c4c410e5d5f65307811d",
+  "schemas/faers-dose-terms.schema.json": "f2fc068f9e19c68c2f7791b2084f7e2152b9acbe33ce0bc431b0cb4cb94235f9",
+  "schemas/faers-reports.schema.json": "765669125f9eff22cbbfcaba27f1a4931fc2b930d6cbef15e36eb262d7a89308",
+  "schemas/fda-warning-letters.schema.json": "7ff37e4f80af7878ff532123e3d664cfb397eb8bf43d669ada6e30e9590f1a65",
+  "schemas/finding.schema.json": "4040dfd53f9287f0cf363e3bc5adc35a40cf7907d3b2625c0448c425717edf4f",
+  "schemas/regulatory-timeline.schema.json": "787d086d88926c29498be57cd745ee1a781276207ed24dd56b2397fd8b32635c"
+ }
+}

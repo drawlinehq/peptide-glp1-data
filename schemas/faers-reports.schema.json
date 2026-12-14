@@ -1,0 +1,51 @@
+{
+ "$schema": "https://specs.frictionlessdata.io/schemas/table-schema.json",
+ "title": "faers-reports.csv",
+ "description": "Counts of reports in FDA's adverse event reporting system by drug, quarter and reaction. Counts of reports only: not a rate and not proof of cause.",
+ "fields": [
+  {
+   "name": "snapshot_date",
+   "type": "string"
+  },
+  {
+   "name": "drug",
+   "type": "string"
+  },
+  {
+   "name": "brands",
+   "type": "string"
+  },
+  {
+   "name": "reports",
+   "type": "string"
+  },
+  {
+   "name": "serious_reports",
+   "type": "string"
+  },
+  {
+   "name": "wrong_dose_or_overdose_reports",
+   "type": "string"
+  },
+  {
+   "name": "most_reported_term",
+   "type": "string"
+  },
+  {
+   "name": "first_report_received",
+   "type": "string"
+  },
+  {
+   "name": "last_report_received",
+   "type": "string"
+  },
+  {
+   "name": "counting",
+   "type": "string"
+  },
+  {
+   "name": "openfda_query",
+   "type": "string"
+  }
+ ]
+}

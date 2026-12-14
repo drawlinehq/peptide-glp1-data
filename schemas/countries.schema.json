@@ -1,0 +1,31 @@
+{
+ "$schema": "https://specs.frictionlessdata.io/schemas/table-schema.json",
+ "title": "countries.csv",
+ "description": "6 places, each with its regulator, what the regulator's own pages say and what we looked for and did not find.",
+ "fields": [
+  {
+   "name": "frozen",
+   "type": "string"
+  },
+  {
+   "name": "place",
+   "type": "string"
+  },
+  {
+   "name": "regulator",
+   "type": "string"
+  },
+  {
+   "name": "what_the_regulator_says",
+   "type": "string"
+  },
+  {
+   "name": "looked_for_and_not_found",
+   "type": "string"
+  },
+  {
+   "name": "read_on",
+   "type": "string"
+  }
+ ]
+}
